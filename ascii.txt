@@ -1,0 +1,36 @@
+           !iiiiiiiiiiiiiiiiiiiiiiiiiiii!
+          jMmmmmmmmmmmmmmmmmmmmmmmmmmmmmMj
+        '|r******************************r|'
+       ;11jr**k%mmmMMMNNNNNNNNMMMmmm%k**rj11;
+       l11jr*kk%mmMMMMNNNHHNNNMMMMmm%kk*rj11l
+       l111ll11jjjrrrrrrrkkrrrrrrrjjj11ll111l
+       l11!...!!!!|`.,:..;;..............!11l
+ `i|;  l11|...i|||;.';'..;;..............|11l .i|!
+ ikrr  l11l..'i|||.`;:...;;..............l11l :%rr`
+ ikrr  l111.`:||i`.:;````;;`````````````.111l :%rr`
+ ikrr::l11j.`!|i,`,;'````;;`````````````.r11l ;%rr`
+ ikrr  l11*..i|!`';,`````;;`````````````.*11l :%rr`
+ ikrr  l11r''i|``;:``````;;`````````````'r11l :%rr`
+ :*jl  l11r::i'':;''''''';;''''''''''''':r11l `*r1.
+       l11j!::,,::,,,,,,,||,,,,,,,,,,,,,!j11l
+       lljr*k%mmMMNNNNHHHHHHHHNNNNMMmm%k*rjll
+       ll*%%mmMMNNNNNHHHHHHHHHHNNNNNMMmm%%*ll
+       l11jr*kk%mmMMMMH|iiii|HMMMMmm%kk*rj11l
+       l11jr***k%%%%mmMmmmmmmMmm%%%%k***rj11l
+       ll1jr!,;;;!!||||||||||||||!!;;;,!rj1ll
+       iMNmMmMm;!!||iiiiiiiiiiii||!!;mMmMmNMi
+       |@kkkk*@!;!!||||||||||||||!!;!@*kkkk@|
+       imMmmmmk;!!||iiiiiiiiiiii||!!;kmmmmMmi
+       ll1jr;:!|iill111111111111llii|!:;rj1ll
+       l11jr!:!!||iillllllllllllii||!!:!rj11l
+     .:jjr**kkk%%mmmMMMNNNNNNMMMmmm%%kkk**rjj:.
+     *%kNNNNNk%%%%%*111111111111*%%%%%kNNNNNk%*
+     jrjkkkkkjrrrrri,,,,,,,,,,,,irrrrrjkkkkkjrj
+     ';;;;l111j111iiiiiiiiiiiiiiii111jj1ll;;;;'
+          |!|il|!!`               i!|il|!!.
+          !;!||!;;`               |;!||!;;.
+          !;!!|!;;`               |;!||!;;.
+          ||illi!!`               i|illi!!.
+          !!|il|!!`               i!|il|!!.
+          .,,:::,`                `,:::,,`
+
