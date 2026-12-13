@@ -17,13 +17,50 @@
 <defs></defs>
 
 <rect x=".5" y=".5" width="984" height="329" rx="15" fill="#161b22" stroke="#30363d"/>
-<g class="t" style="animation-delay:0.00s"><text class="num" x="36" y="58">—</text><text class="lab" x="36" y="80">contribuições em 12 meses</text></g>
-<g class="t" style="animation-delay:0.12s"><text class="num" x="272" y="58">—</text><text class="lab" x="272" y="80">dias seguidos agora</text></g>
-<g class="t" style="animation-delay:0.24s"><text class="num" x="508" y="58">—</text><text class="lab" x="508" y="80">maior sequência</text></g>
-<g class="t" style="animation-delay:0.36s"><text class="num" x="744" y="58">—</text><text class="lab" x="744" y="80">melhor dia</text></g>
+<g class="t" style="animation-delay:0.00s"><text class="num" x="36" y="58">30</text><text class="lab" x="36" y="80">contribuições em 12 meses</text></g>
+<g class="t" style="animation-delay:0.12s"><text class="num" x="272" y="58">2</text><text class="lab" x="272" y="80">dias seguidos agora</text></g>
+<g class="t" style="animation-delay:0.24s"><text class="num" x="508" y="58">2</text><text class="lab" x="508" y="80">maior sequência</text></g>
+<g class="t" style="animation-delay:0.36s"><text class="num" x="744" y="58">7</text><text class="lab" x="744" y="80">melhor dia (12/12)</text></g>
 <line x1="36" x2="949" y1="104" y2="104" stroke="#30363d"/>
 <text class="tit" x="36" y="134">atividade · últimas 26 semanas</text>
-<text class="txt" x="36" y="210">Os números aparecem depois da primeira execução da Action.</text>
+<rect class="bar" x="36" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.000s"/>
+<rect class="bar" x="56" y="218.8" width="14" height="81.2" rx="3" fill="#14b8a6" fill-opacity="0.76" style="animation-delay:0.035s"/>
+<rect class="bar" x="76" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.070s"/>
+<rect class="bar" x="96" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.105s"/>
+<rect class="bar" x="116" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.140s"/>
+<rect class="bar" x="136" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.175s"/>
+<rect class="bar" x="156" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.210s"/>
+<rect class="bar" x="176" y="186.2" width="14" height="113.8" rx="3" fill="#14b8a6" fill-opacity="0.92" style="animation-delay:0.245s"/>
+<rect class="bar" x="196" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.280s"/>
+<rect class="bar" x="216" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.315s"/>
+<rect class="bar" x="236" y="251.2" width="14" height="48.8" rx="3" fill="#14b8a6" fill-opacity="0.59" style="animation-delay:0.350s"/>
+<rect class="bar" x="256" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.385s"/>
+<rect class="bar" x="276" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.420s"/>
+<rect class="bar" x="296" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.455s"/>
+<rect class="bar" x="316" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.490s"/>
+<rect class="bar" x="336" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.525s"/>
+<rect class="bar" x="356" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.560s"/>
+<rect class="bar" x="376" y="283.8" width="14" height="16.2" rx="3" fill="#14b8a6" fill-opacity="0.43" style="animation-delay:0.595s"/>
+<rect class="bar" x="396" y="251.2" width="14" height="48.8" rx="3" fill="#14b8a6" fill-opacity="0.59" style="animation-delay:0.630s"/>
+<rect class="bar" x="416" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.665s"/>
+<rect class="bar" x="436" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.700s"/>
+<rect class="bar" x="456" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.735s"/>
+<rect class="bar" x="476" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.770s"/>
+<rect class="bar" x="496" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.805s"/>
+<rect class="bar" x="516" y="297.0" width="14" height="3.0" rx="3" fill="#21262d" fill-opacity="0.35" style="animation-delay:0.840s"/>
+<rect class="bar" x="536" y="170.0" width="14" height="130.0" rx="3" fill="#14b8a6" fill-opacity="1.00" style="animation-delay:0.875s"/>
+<text class="lab" x="36" y="318">Jun/26</text>
+<text class="lab" x="550" y="318" text-anchor="end">hoje</text>
 <text class="tit" x="600" y="134">linguagens mais usadas</text>
-<text class="txt" x="600" y="210">Aparece depois da primeira execução.</text>
+<clipPath id="lb"><rect x="600" y="150" width="349" height="14" rx="7"/></clipPath>
+<g clip-path="url(#lb)">
+<rect class="lh" x="600.0" y="150" width="133.8" height="14" fill="#f1e05a" style="animation-delay:0.00s"/>
+<rect class="lh" x="733.8" y="150" width="107.8" height="14" fill="#e34c26" style="animation-delay:0.12s"/>
+<rect class="lh" x="841.6" y="150" width="65.9" height="14" fill="#663399" style="animation-delay:0.24s"/>
+<rect class="lh" x="907.4" y="150" width="41.6" height="14" fill="#3572A5" style="animation-delay:0.36s"/>
+</g>
+<g class="t" style="animation-delay:0.50s"><circle cx="606" cy="192" r="5" fill="#f1e05a"/><text class="txt" x="620" y="196">JavaScript</text><text class="lab" x="949" y="196" text-anchor="end">38.3%</text></g>
+<g class="t" style="animation-delay:0.60s"><circle cx="606" cy="216" r="5" fill="#e34c26"/><text class="txt" x="620" y="220">HTML</text><text class="lab" x="949" y="220" text-anchor="end">30.9%</text></g>
+<g class="t" style="animation-delay:0.70s"><circle cx="606" cy="240" r="5" fill="#663399"/><text class="txt" x="620" y="244">CSS</text><text class="lab" x="949" y="244" text-anchor="end">18.9%</text></g>
+<g class="t" style="animation-delay:0.80s"><circle cx="606" cy="264" r="5" fill="#3572A5"/><text class="txt" x="620" y="268">Python</text><text class="lab" x="949" y="268" text-anchor="end">11.9%</text></g>
 </svg>
