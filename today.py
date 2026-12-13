@@ -290,6 +290,12 @@ def main():
     ls = linhas(stats)
     for nome in TEMAS:
         (ROOT / nome).write_text(svg(nome, ls, ascii_art), encoding="utf-8")
+    # muda o ?v= no README para o GitHub não mostrar a imagem antiga do cache
+    import re, time
+    readme = ROOT / "README.md"
+    txt = readme.read_text(encoding="utf-8")
+    novo = re.sub(r"(_mode\.svg)(\?v=\d+)?", rf"\g<1>?v={int(time.time())}", txt)
+    readme.write_text(novo, encoding="utf-8")
     print("SVGs gerados.", stats)
 
 
