@@ -235,9 +235,9 @@ def projetos(tema):
         s.append(f'<rect class="borda" width="{cw}" height="{ch}" rx="12" fill="none" stroke="{t["accent"]}" '
                  f'stroke-width="1.6" style="animation-delay:-{i * 1.3:.1f}s" pathLength="660"/>')
         s.append(f'<text class="nome" x="20" y="32">{escape(nome)}</text>')
-        s.append(f'<circle class="dot" cx="{cw - 78}" cy="27" r="3.5"/>')
-        s.append(f'<text class="sts" x="{cw - 68}" y="31">{escape(tipo)}</text>')
-        for k, ln in enumerate(textwrap.wrap(desc, 38)[:3]):
+        s.append(f'<circle class="dot" cx="{cw - 18 - len(tipo) * 7 - 10}" cy="27" r="3.5"/>')
+        s.append(f'<text class="sts" x="{cw - 18}" y="31" text-anchor="end">{escape(tipo)}</text>')
+        for k, ln in enumerate(textwrap.wrap(desc, 35)[:3]):
             s.append(f'<text class="desc" x="20" y="{60 + k * 18}">{escape(ln)}</text>')
         tx = 20
         for tg in tags[:3]:

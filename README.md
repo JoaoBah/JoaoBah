@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/banner_dark.svg?v=1797127156">
-  <img alt="João Vitor, estudante de TADS" src="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/banner_light.svg?v=1797127156">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/banner_dark.svg?v=1797127205">
+  <img alt="João Vitor, estudante de TADS" src="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/banner_light.svg?v=1797127205">
 </picture>
 
 <p align="center">
@@ -13,23 +13,23 @@ Faço TADS no IFPR de Cascavel e, fora da aula, passo o tempo montando sistemas 
 
 <a href="https://github.com/JoaoBah">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/dark_mode.svg?v=1797127156">
-    <img alt="João Vitor — perfil do GitHub" src="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/light_mode.svg?v=1797127156">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/dark_mode.svg?v=1797127205">
+    <img alt="João Vitor — perfil do GitHub" src="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/light_mode.svg?v=1797127205">
   </picture>
 </a>
 
 ## O que eu uso
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/skills_dark.svg?v=1797127156">
-  <img alt="Linguagens e ferramentas: JavaScript, C, SQL, n8n, PostgreSQL, Docker, Nginx, Cloudflare" src="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/skills_light.svg?v=1797127156">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/skills_dark.svg?v=1797127205">
+  <img alt="Linguagens e ferramentas: JavaScript, C, SQL, n8n, PostgreSQL, Docker, Nginx, Cloudflare" src="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/skills_light.svg?v=1797127205">
 </picture>
 
 ## No que estou mexendo
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/projetos_dark.svg?v=1797127156">
-  <img alt="Projetos: SGE Frota, Escala, SSO, Pingou, Painel 12V e Smart Frota" src="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/projetos_light.svg?v=1797127156">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/projetos_dark.svg?v=1797127205">
+  <img alt="Projetos: SGE Frota, Escala, SSO, Pingou, Painel 12V e Smart Frota" src="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/projetos_light.svg?v=1797127205">
 </picture>
 
 <details>
@@ -50,8 +50,8 @@ Faço TADS no IFPR de Cascavel e, fora da aula, passo o tempo montando sistemas 
 ## Meus números
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/painel_dark.svg?v=1797127156">
-  <img alt="Contribuições, sequência de dias e linguagens mais usadas" src="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/painel_light.svg?v=1797127156">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/painel_dark.svg?v=1797127205">
+  <img alt="Contribuições, sequência de dias e linguagens mais usadas" src="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/painel_light.svg?v=1797127205">
 </picture>
 
 <picture>
@@ -68,6 +68,6 @@ Nada aqui é imagem de serviço de terceiros: o card, o banner, os projetos e os
 </details>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/rodape_dark.svg?v=1797127156">
-  <img alt="Valeu por passar por aqui" src="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/rodape_light.svg?v=1797127156">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/rodape_dark.svg?v=1797127205">
+  <img alt="Valeu por passar por aqui" src="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/rodape_light.svg?v=1797127205">
 </picture>

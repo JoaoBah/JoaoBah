@@ -20,8 +20,8 @@
 <rect width="318" height="168" rx="12" fill="#0d1117" stroke="#30363d"/>
 <rect class="borda" width="318" height="168" rx="12" fill="none" stroke="#14b8a6" stroke-width="1.6" style="animation-delay:-0.0s" pathLength="660"/>
 <text class="nome" x="20" y="32">SGE Frota</text>
-<circle class="dot" cx="240" cy="27" r="3.5"/>
-<text class="sts" x="250" y="31">trabalho</text>
+<circle class="dot" cx="234" cy="27" r="3.5"/>
+<text class="sts" x="300" y="31" text-anchor="end">trabalho</text>
 <text class="desc" x="20" y="60">Estoque e manutenção da frota num</text>
 <text class="desc" x="20" y="78">webapp ligado ao n8n e ao Google</text>
 <text class="desc" x="20" y="96">Sheets.</text>
@@ -33,11 +33,11 @@
 <rect width="318" height="168" rx="12" fill="#0d1117" stroke="#30363d"/>
 <rect class="borda" width="318" height="168" rx="12" fill="none" stroke="#14b8a6" stroke-width="1.6" style="animation-delay:-1.3s" pathLength="660"/>
 <text class="nome" x="20" y="32">Escala</text>
-<circle class="dot" cx="240" cy="27" r="3.5"/>
-<text class="sts" x="250" y="31">trabalho</text>
+<circle class="dot" cx="234" cy="27" r="3.5"/>
+<text class="sts" x="300" y="31" text-anchor="end">trabalho</text>
 <text class="desc" x="20" y="60">Site de escala de motoristas e</text>
-<text class="desc" x="20" y="78">ajudantes, com leva e traz. Dados no</text>
-<text class="desc" x="20" y="96">PostgreSQL.</text>
+<text class="desc" x="20" y="78">ajudantes, com leva e traz. Dados</text>
+<text class="desc" x="20" y="96">no PostgreSQL.</text>
 <rect x="20" y="130" width="90" height="22" rx="11" fill="#14b8a6" fill-opacity=".14"/><text class="tag" x="29" y="145">PostgreSQL</text>
 <rect x="118" y="130" width="40" height="22" rx="11" fill="#14b8a6" fill-opacity=".14"/><text class="tag" x="127" y="145">n8n</text>
 <rect x="166" y="130" width="47" height="22" rx="11" fill="#14b8a6" fill-opacity=".14"/><text class="tag" x="175" y="145">HTML</text>
@@ -46,10 +46,11 @@
 <rect width="318" height="168" rx="12" fill="#0d1117" stroke="#30363d"/>
 <rect class="borda" width="318" height="168" rx="12" fill="none" stroke="#14b8a6" stroke-width="1.6" style="animation-delay:-2.6s" pathLength="660"/>
 <text class="nome" x="20" y="32">SSO</text>
-<circle class="dot" cx="240" cy="27" r="3.5"/>
-<text class="sts" x="250" y="31">trabalho</text>
-<text class="desc" x="20" y="60">Login único entre vários sistemas, com</text>
-<text class="desc" x="20" y="78">JWT guardado em cookie de sessão.</text>
+<circle class="dot" cx="234" cy="27" r="3.5"/>
+<text class="sts" x="300" y="31" text-anchor="end">trabalho</text>
+<text class="desc" x="20" y="60">Login único entre vários sistemas,</text>
+<text class="desc" x="20" y="78">com JWT guardado em cookie de</text>
+<text class="desc" x="20" y="96">sessão.</text>
 <rect x="20" y="130" width="40" height="22" rx="11" fill="#14b8a6" fill-opacity=".14"/><text class="tag" x="29" y="145">n8n</text>
 <rect x="68" y="130" width="90" height="22" rx="11" fill="#14b8a6" fill-opacity=".14"/><text class="tag" x="77" y="145">PostgreSQL</text>
 <rect x="166" y="130" width="40" height="22" rx="11" fill="#14b8a6" fill-opacity=".14"/><text class="tag" x="175" y="145">JWT</text>
@@ -58,10 +59,11 @@
 <rect width="318" height="168" rx="12" fill="#0d1117" stroke="#30363d"/>
 <rect class="borda" width="318" height="168" rx="12" fill="none" stroke="#14b8a6" stroke-width="1.6" style="animation-delay:-3.9s" pathLength="660"/>
 <text class="nome" x="20" y="32">Pingou</text>
-<circle class="dot" cx="240" cy="27" r="3.5"/>
-<text class="sts" x="250" y="31">pessoal</text>
-<text class="desc" x="20" y="60">App de finanças pessoais. A marca e a</text>
-<text class="desc" x="20" y="78">identidade visual saíram daqui também.</text>
+<circle class="dot" cx="241" cy="27" r="3.5"/>
+<text class="sts" x="300" y="31" text-anchor="end">pessoal</text>
+<text class="desc" x="20" y="60">App de finanças pessoais. A marca e</text>
+<text class="desc" x="20" y="78">a identidade visual saíram daqui</text>
+<text class="desc" x="20" y="96">também.</text>
 <rect x="20" y="130" width="61" height="22" rx="11" fill="#14b8a6" fill-opacity=".14"/><text class="tag" x="29" y="145">Design</text>
 <rect x="89" y="130" width="76" height="22" rx="11" fill="#14b8a6" fill-opacity=".14"/><text class="tag" x="98" y="145">Finanças</text>
 </g></g>
@@ -69,11 +71,11 @@
 <rect width="318" height="168" rx="12" fill="#0d1117" stroke="#30363d"/>
 <rect class="borda" width="318" height="168" rx="12" fill="none" stroke="#14b8a6" stroke-width="1.6" style="animation-delay:-5.2s" pathLength="660"/>
 <text class="nome" x="20" y="32">Painel 12V</text>
-<circle class="dot" cx="240" cy="27" r="3.5"/>
-<text class="sts" x="250" y="31">garagem</text>
-<text class="desc" x="20" y="60">Tomada, botão e voltímetro no lugar do</text>
-<text class="desc" x="20" y="78">cinzeiro do Vectra. Peça impressa em</text>
-<text class="desc" x="20" y="96">3D.</text>
+<circle class="dot" cx="241" cy="27" r="3.5"/>
+<text class="sts" x="300" y="31" text-anchor="end">garagem</text>
+<text class="desc" x="20" y="60">Tomada, botão e voltímetro no lugar</text>
+<text class="desc" x="20" y="78">do cinzeiro do Vectra. Peça</text>
+<text class="desc" x="20" y="96">impressa em 3D.</text>
 <rect x="20" y="130" width="32" height="22" rx="11" fill="#14b8a6" fill-opacity=".14"/><text class="tag" x="29" y="145">3D</text>
 <rect x="60" y="130" width="90" height="22" rx="11" fill="#14b8a6" fill-opacity=".14"/><text class="tag" x="69" y="145">Eletrônica</text>
 </g></g>
@@ -81,11 +83,11 @@
 <rect width="318" height="168" rx="12" fill="#0d1117" stroke="#30363d"/>
 <rect class="borda" width="318" height="168" rx="12" fill="none" stroke="#14b8a6" stroke-width="1.6" style="animation-delay:-6.5s" pathLength="660"/>
 <text class="nome" x="20" y="32">Smart Frota</text>
-<circle class="dot" cx="240" cy="27" r="3.5"/>
-<text class="sts" x="250" y="31">escola</text>
+<circle class="dot" cx="248" cy="27" r="3.5"/>
+<text class="sts" x="300" y="31" text-anchor="end">escola</text>
 <text class="desc" x="20" y="60">Projeto do CEEP feito com a Neli:</text>
-<text class="desc" x="20" y="78">telas e documentação de um controle de</text>
-<text class="desc" x="20" y="96">frota.</text>
+<text class="desc" x="20" y="78">telas e documentação de um controle</text>
+<text class="desc" x="20" y="96">de frota.</text>
 <rect x="20" y="130" width="54" height="22" rx="11" fill="#14b8a6" fill-opacity=".14"/><text class="tag" x="29" y="145">Telas</text>
 <rect x="82" y="130" width="47" height="22" rx="11" fill="#14b8a6" fill-opacity=".14"/><text class="tag" x="91" y="145">Docs</text>
 </g></g>
