@@ -2,7 +2,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="985px" height="530px" font-family="Consolas,'DejaVu Sans Mono',Menlo,'Courier New',monospace" font-size="16px">
 <style>
 text, tspan { white-space: pre; }
-.ascii { fill: #14b8a6; font-size: 6.91px; }
+.ascii { fill: #14b8a6; font-size: 7.67px; }
 .key { fill: #5eead4; }
 .value { fill: #e6edf3; }
 .cc { fill: #484f58; }
@@ -15,69 +15,63 @@ text, tspan { white-space: pre; }
 @media (prefers-reduced-motion: reduce) { .l { animation: none; } .cur { animation: none; } }
 </style>
 <rect x="0.5" y="0.5" width="984" height="529" rx="15" fill="#161b22" stroke="#30363d"/>
-<text class="ascii l" x="26.3" y="18.6" style="animation-delay:0.000s">====================================-=====--=------------==---==============--------</text>
-<text class="ascii l" x="26.3" y="26.9" style="animation-delay:0.012s">:::::::::::::.::...................                                   ..............</text>
-<text class="ascii l" x="26.3" y="35.2" style="animation-delay:0.024s">::::::::::..:........................                                   ............</text>
-<text class="ascii l" x="26.3" y="43.5" style="animation-delay:0.036s">:::::::::..............................                                   ..........</text>
-<text class="ascii l" x="26.3" y="51.8" style="animation-delay:0.048s">:::::::..............................  ..                                      .....</text>
-<text class="ascii l" x="26.3" y="60.1" style="animation-delay:0.060s">::::................................  : ...                                   ......</text>
-<text class="ascii l" x="26.3" y="68.4" style="animation-delay:0.072s">:........:..........   ............. :-: .....                             .. ......</text>
-<text class="ascii l" x="26.3" y="76.7" style="animation-delay:0.084s">..........:.....   ..::..  ........ .---: .......                         ...  .....</text>
-<text class="ascii l" x="26.3" y="85.0" style="animation-delay:0.096s">......... . .... :.:-==++=: ...... .-:-::: ...........                   ....   ....</text>
-<text class="ascii l" x="26.3" y="93.3" style="animation-delay:0.108s">.......  ......        ==== ....  :-:::::-:  ...........              ..  ..........</text>
-<text class="ascii l" x="26.3" y="101.6" style="animation-delay:0.120s">...... :- .. . .+- ..  ==+=  ..  :-::::::::-. ....   ........ .       ...... .......</text>
-<text class="ascii l" x="26.3" y="109.9" style="animation-delay:0.132s">.. ... -=  . :-+**- .. . .:. .. .. .:::::::.   ...:... ...............  ............</text>
-<text class="ascii l" x="26.3" y="118.2" style="animation-delay:0.144s">.......   .. -*+++=. .    :  ..    ....:::. . . .:. . ..............................</text>
-<text class="ascii l" x="26.3" y="126.5" style="animation-delay:0.156s">............ .***+.  .-.. -: . ..-::-=...:.--.=:  .. ...............................</text>
-<text class="ascii l" x="26.3" y="134.8" style="animation-delay:0.168s">............. :++: ..:..  .-  .-+*#**#*=..:.:=--====:  .............................</text>
-<text class="ascii l" x="26.3" y="143.1" style="animation-delay:0.180s">.............. .:  ..:+=:..-..-=+*+##*#%+..:*+-+++*++=. ............................</text>
-<text class="ascii l" x="26.3" y="151.4" style="animation-delay:0.192s">......... ..       . .++*=..:....-=*##***-.###*****####=. ..........................</text>
-<text class="ascii l" x="26.3" y="159.7" style="animation-delay:0.204s">.......... =#+::==.-=++-::------:..:+++==++%###########%#: ...........::.::......:::</text>
-<text class="ascii l" x="26.3" y="167.9" style="animation-delay:0.216s">.......... -+#%%#+..++-:-==--------+*##=*%#**%%%@%@%%@@@@%:..:-.::... ...:::::::::::</text>
-<text class="ascii l" x="26.3" y="176.2" style="animation-delay:0.228s">........::.. .:::-: ==.++------::*%%%@####%%%%@@%%@%%%%%%#*.:=..:.       .::::::::::</text>
-<text class="ascii l" x="26.3" y="184.5" style="animation-delay:0.240s">:::::::::::::....:-.=:=*+-----:.=%#%%%%@#%%%@@@@@@@@@@%##**:..-:.----.    .:::::::::</text>
-<text class="ascii l" x="26.3" y="192.8" style="animation-delay:0.252s">::::::::::..::::.:-*-:++=----:.:*#%%%@@%%@%%+=-::---=+*##*#=--+:.*#%@#+=: :---------</text>
-<text class="ascii l" x="26.3" y="201.1" style="animation-delay:0.264s">::::::::... :::.:-.=:-+=-----:-#%%#*%%%@@%%=....::..:-:-###+-==+==#%**++..----------</text>
-<text class="ascii l" x="26.3" y="209.4" style="animation-delay:0.276s">:::::...-++.....:-.:-==-----::#%#%##**%%@%#:..--=--::--:+#+=:-=+++=-=#%*++:.:-------</text>
-<text class="ascii l" x="26.3" y="217.7" style="animation-delay:0.288s">-:::.:-**+++=+=+====++=-----: =@%%%%%-*@%%%:.-----=::--:-#*+======:-##+=------------</text>
-<text class="ascii l" x="26.3" y="226.0" style="animation-delay:0.300s">..:-=**+======+++=-----------.:%@%%%#..#@%#+..:--=::-=-:-***+--:..::--++=-==--------</text>
-<text class="ascii l" x="26.3" y="234.3" style="animation-delay:0.312s">:::::--=========------------::+*@@@%+..-%@#*+-::...:---=#%**+:.-::-=:--==-==++-----=</text>
-<text class="ascii l" x="26.3" y="242.6" style="animation-delay:0.324s">----:...-==-:::::::.:.:--::==**#@@%#-:-.+%@%%@##**###%%%%@-:-..::---::-:-+**+=------</text>
-<text class="ascii l" x="26.3" y="250.9" style="animation-delay:0.336s">-------:..:: :---: .:---==*%%%%@@@@+.=%.:*@@@@@@@%@@@@%%%%-+*+:--..:..::++**+=----==</text>
-<text class="ascii l" x="26.3" y="259.2" style="animation-delay:0.348s">----------:..----..=*#%%@%%#%@@@@@%=:*%+:+@%@@@@@@%@@%%%%+:=+#=:-..:::-==++=------==</text>
-<text class="ascii l" x="26.3" y="267.5" style="animation-delay:0.360s">----------------.=%@%%#@@@@%@@@@@@##%#*%%%%%@@@@@%@%##%%%-:::==-:+%#*-:-:--..-----==</text>
-<text class="ascii l" x="26.3" y="275.8" style="animation-delay:0.372s">---------------.:@%%%%###%@@@@@@@@@@@%%@@@@@@@@%@%@%#%%%@*. :....:::::.--:. .-------</text>
-<text class="ascii l" x="26.3" y="284.1" style="animation-delay:0.384s">---------------:.=%@@%%%%#%@@@@%@@%@@@%@@%@@%@@@@@@@%%%%*=.... :.  .:-:-:-. .-------</text>
-<text class="ascii l" x="26.3" y="292.4" style="animation-delay:0.396s">----------------:.:*%@@@@@%%@%%@%@%%@%*%%#%%#%%#%%@%@@*=: :.::.   ... .:....:-------</text>
-<text class="ascii l" x="26.3" y="300.7" style="animation-delay:0.408s">:::::::::::::-----:..:=%@%@%@%#%###*@%#%@%%@%@@%%#%*%*=*: :....::       .:::--------</text>
-<text class="ascii l" x="26.3" y="309.0" style="animation-delay:0.420s">::::::::::::::::-----: -#%%%#%#%%#@*#@#+%#=*==+=**#%@=*#. ......:.     -- ----------</text>
-<text class="ascii l" x="26.3" y="317.3" style="animation-delay:0.432s">:::::::::::::::::::::: ++#*##@%**--::::.:::::... ..:=-**. .... .. .   .-=:.:--------</text>
-<text class="ascii l" x="26.3" y="325.6" style="animation-delay:0.444s">:::::::::::::::::::::: +#+%@%+- ...:---------:::...  -**. .......:... . :=-::-------</text>
-<text class="ascii l" x="26.3" y="333.8" style="animation-delay:0.456s">:::::::::::::::::::::: =%=+=: ..:--.:-=-----::-:::.. -#+: ....:.....::.::-::--------</text>
-<text class="ascii l" x="26.3" y="342.1" style="animation-delay:0.468s">:::::::::::::::::::::: -@=   ..:--=-:.:----::-::::.  .#*: ..:  ... ......::.::------</text>
-<text class="ascii l" x="26.3" y="350.4" style="animation-delay:0.480s">:::::::::::::::::::::: -%-:::....::-=-.:==:.-::..  .-=+*- ....           .. .:::----</text>
-<text class="ascii l" x="26.3" y="358.7" style="animation-delay:0.492s">:::::::::::::::::::::: -#+###**:=:.:..:::-::....:-=#+++*= ...:.       .. .:..::::---</text>
-<text class="ascii l" x="26.3" y="367.0" style="animation-delay:0.504s">:::::::::::::::::::::: :##%####*@#*@+= :::..+=*#+%+*+*#*+. .....      .: ::.:::::::-</text>
-<text class="ascii l" x="26.3" y="375.3" style="animation-delay:0.516s">::::::::::::::::::::::..*%@%%%%#@*+##*:::.:=##+%+#**%#*+-. ..  .           .::::::::</text>
-<text class="ascii l" x="26.3" y="383.6" style="animation-delay:0.528s">:::::::::::::::::::::: .**%%%@@%####**#-..:+*#*%###%%#+=.  ..      .:.  .  ..:::::::</text>
-<text class="ascii l" x="26.3" y="391.9" style="animation-delay:0.540s">::::::::::::::::::::::. :=+#%@@@%##**++-:::-####%@%#+=:. .....  .  :::   . ..:::::::</text>
-<text class="ascii l" x="26.3" y="400.2" style="animation-delay:0.552s">:::::::::::::::::::::::. ...:-=+*#%%#**+..-++##*+=-.   ...... ..  .:::..     :::::::</text>
-<text class="ascii l" x="26.3" y="408.5" style="animation-delay:0.564s">:.:::::::::::::::::::::::::.... ...::::   .....    .........   .  .:::::... .:::::::</text>
-<text class="ascii l" x="26.3" y="416.8" style="animation-delay:0.576s">.....::::::::::::::::::::::::::::......:::.::::::............  .  .::::.....::::::::</text>
-<text class="ascii l" x="26.3" y="425.1" style="animation-delay:0.588s">.....::..:::::::::::::::::::::::::::::::::::::::............ .:...:::--- .::.:====+=</text>
-<text class="ascii l" x="26.3" y="433.4" style="animation-delay:0.600s">:::::::::::::::::::::::::::::::::::::-::::-----------:::::...  ...=-=-=+: ...:*+++++</text>
-<text class="ascii l" x="26.3" y="441.7" style="animation-delay:0.612s">::-::::::::::::-:---::----------------=============--==----:.   .===+++=.  ..:**++++</text>
-<text class="ascii l" x="26.3" y="450.0" style="animation-delay:0.624s">----------------====-=-=====++=++=++*++++=++++++++=+++==---:.   :=======.  ...-*****</text>
-<text class="ascii l" x="26.3" y="458.3" style="animation-delay:0.636s">-=====================++++++++++++++++++++*+++++++++++++===-::..---:---==... -+**#**</text>
-<text class="ascii l" x="26.3" y="466.6" style="animation-delay:0.648s">====++=+++=+==++=++++++++*++++++****=**+***************+++-=+-..-=---:---::.:*#*****</text>
-<text class="ascii l" x="26.3" y="474.9" style="animation-delay:0.660s">==+++++++****+++********+*++*******++*********************+=:.:=+=======-:====******</text>
-<text class="ascii l" x="26.3" y="483.2" style="animation-delay:0.672s">++*******++**************+++*******++**###*#*****#****+-=+=:-+********+=-===*=+*****</text>
-<text class="ascii l" x="26.3" y="491.5" style="animation-delay:0.684s">***********************************+*#*###**#****#*****=-==****#**#*##**+***#+**#***</text>
-<text class="ascii l" x="26.3" y="499.8" style="animation-delay:0.696s">**++****************+******************#**#*****##*****#####**#**#******==##*=*#####</text>
-<text class="ascii l" x="26.3" y="508.0" style="animation-delay:0.708s">***+*****+****+***********************************+******##*******###***+::::=#**##*</text>
-<text class="ascii l" x="26.3" y="516.3" style="animation-delay:0.720s">**+**+**********+*****************++***************++*#***#****#*###******+=++******</text>
+<text class="ascii l" x="53.3" y="19.4" style="animation-delay:0.000s"> .                                       . .      .    .</text>
+<text class="ascii l" x="53.3" y="28.6" style="animation-delay:0.012s">.  ...............     ...::::::::::....     .       ..... .....</text>
+<text class="ascii l" x="53.3" y="37.8" style="animation-delay:0.024s">...                  ..::::--====-===+=-::. . ..    .   .......</text>
+<text class="ascii l" x="53.3" y="47.0" style="animation-delay:0.036s">   . ...  .........::-==+++*****#**+-.::..:.        .. . .    ..</text>
+<text class="ascii l" x="53.3" y="56.2" style="animation-delay:0.048s">............    ..:--==****#####++-=.:*:+-                ..</text>
+<text class="ascii l" x="53.3" y="65.4" style="animation-delay:0.060s">........  .   ..:--======+**#%###*+-.*-+-::-=:.       . .....</text>
+<text class="ascii l" x="53.3" y="74.6" style="animation-delay:0.072s">..     . ...  .:-=+++**##**++**-*=::%#=#+*+=:.-:    . .     ..</text>
+<text class="ascii l" x="53.3" y="83.8" style="animation-delay:0.084s">. .      .  ..-:----+*++++**#**++ :@+*#**-@=+== :      .. .   .</text>
+<text class="ascii l" x="53.3" y="93.0" style="animation-delay:0.096s">          ....-+=+%%%###%%%%%%+*+*@@%%#+#-=+#= ::   .    .. .</text>
+<text class="ascii l" x="53.3" y="102.2" style="animation-delay:0.108s">.... .     .-**%%++*#%%%%@@*: ...:..-+==*-=#%:-:..:. .    .. ..</text>
+<text class="ascii l" x="53.3" y="111.4" style="animation-delay:0.120s">         .-+*#%@@@@%++%@*-.:--:-:-.::.:-:==%%-=--:.:.. .    ..</text>
+<text class="ascii l" x="53.3" y="120.6" style="animation-delay:0.132s">      ...-=*#%%@@@@%%%=:-==:.:-=++*=::-==**=.-+-:.-+-.  .    ..</text>
+<text class="ascii l" x="53.3" y="129.8" style="animation-delay:0.144s">....... .-=+#*#+:..::::::::------==:::-+#-=*%*-=- +*:-.  .    ..</text>
+<text class="ascii l" x="53.3" y="139.0" style="animation-delay:0.156s">........-+##-..::::...:.. ..:::..==-..:..*+=++++=*%+-=:..     ..</text>
+<text class="ascii l" x="53.3" y="148.2" style="animation-delay:0.168s">.......:=*:.:-::::... .-**+++++=:. .--.:::-*=+..-*%@=+-.     ...</text>
+<text class="ascii l" x="53.3" y="157.4" style="animation-delay:0.180s">.......=+ ::-:::... =++======-=-===-:.-=-...-==.---@#+=-.... ...</text>
+<text class="ascii l" x="53.3" y="166.6" style="animation-delay:0.192s">......:=.::...... :+====--=========---=.:++-.=---:-:@#+=........</text>
+<text class="ascii l" x="53.3" y="175.8" style="animation-delay:0.204s">  .. .:=........ =*#*#***+++***#%%#****==-.-+*-.---:.:..</text>
+<text class="ascii l" x="53.3" y="185.0" style="animation-delay:0.216s">     .:=+- .....:*=+*+*@%%%%@#=-:.... .+**+*=-==.--::++-:.</text>
+<text class="ascii l" x="53.3" y="194.2" style="animation-delay:0.228s">     .:..+*+-..:..-::: -:==--:::===--:...+*%##%*:..-:-+-:.</text>
+<text class="ascii l" x="53.3" y="203.4" style="animation-delay:0.240s">   ..-:- *#@:-%=*=+===: --..+:=+-     :-. :.*****+.:=::..     ..</text>
+<text class="ascii l" x="53.3" y="212.6" style="animation-delay:0.252s">.      ..=+*:: =+*+**--+.=*.*+*==#*##=+=:%*-:++++**.----:     ..</text>
+<text class="ascii l" x="53.3" y="221.8" style="animation-delay:0.264s">          =+=: =..: :-:-#-=:  :=.=.--:...*+**-===###.-=+-:  .  .</text>
+<text class="ascii l" x="53.3" y="231.0" style="animation-delay:0.276s">.  ..-::=@#*==-= ---=::+=--*.-=--=*#* -*.+++**%#**=#-.==::......</text>
+<text class="ascii l" x="53.3" y="240.2" style="animation-delay:0.288s">.      :....::+-=****=@@##%+-.=#%*:..:::***++******=%#++=:    .</text>
+<text class="ascii l" x="53.3" y="249.4" style="animation-delay:0.300s">    .:--==---=%%*+=++@=-%=+*@#-+=+++*###*+++***##+#*==.=..   .</text>
+<text class="ascii l" x="53.3" y="258.6" style="animation-delay:0.312s">.....=+#@@@@@@****#*+*=#**#++#:+****++*+*+**#*****-:*+ *</text>
+<text class="ascii l" x="53.3" y="267.8" style="animation-delay:0.324s">     .:-:.:++*##****+===-+=---+=****++**++*##***#+=--=:=</text>
+<text class="ascii l" x="53.3" y="277.0" style="animation-delay:0.336s">     :-+.:==--###**+-**==-=++=---**********#+**#=+%++=#=-:.....</text>
+<text class="ascii l" x="53.3" y="286.2" style="animation-delay:0.348s">     .::.=+%*==%**+%%-=**=+==*%@*=*********+***=-+*##+-:.:....</text>
+<text class="ascii l" x="53.3" y="295.4" style="animation-delay:0.360s">      .. :=##+-@#**-=-+=:--:.:=-***+****+*+**##+%*+-=-::.</text>
+<text class="ascii l" x="53.3" y="304.6" style="animation-delay:0.372s">      .:.:-===.%#*+**%#**##%##**++#++***##**#%**#:*=-::.     ..</text>
+<text class="ascii l" x="53.3" y="313.8" style="animation-delay:0.384s">        .--+*+++%#****++--++*+=**+*****++**#%*=%*-++=+-..      .</text>
+<text class="ascii l" x="53.3" y="323.0" style="animation-delay:0.396s">......:=***#**+=-*#*++++++--=+*=*++=*+**#%%%#+*%.-=-*.:.</text>
+<text class="ascii l" x="53.3" y="332.2" style="animation-delay:0.408s"> ..   .-=##@@@@@@=**++*++**+==+=*+*#*#*##*+*++**####*=:</text>
+<text class="ascii l" x="53.3" y="341.4" style="animation-delay:0.420s">.......:=+*%%*#@@@*=+**+*+=++++***+++++==+*++++%***=---.........</text>
+<text class="ascii l" x="53.3" y="350.6" style="animation-delay:0.432s">.........-*#*@@@%%@%#++==++++++++==-=+*+***++++%%%=#*      ..</text>
+<text class="ascii l" x="53.3" y="359.8" style="animation-delay:0.444s">......  .::--.*@%@@@%+##*+++++==+++++++*+++++***#**-=.  ...</text>
+<text class="ascii l" x="53.3" y="369.0" style="animation-delay:0.456s">........ :-.:-@=.*#@%=*#**+++++++++++=++=+++++#=@++:=. .   .....</text>
+<text class="ascii l" x="53.3" y="378.2" style="animation-delay:0.468s">...     ..:+*##+=. *@=*##**++++++==++++++++++**==*=::    .......</text>
+<text class="ascii l" x="53.3" y="387.4" style="animation-delay:0.480s">.. ......  :-=+#%%*@@=**#**+*+***+++++==++++++++=-::. ...   .. .</text>
+<text class="ascii l" x="53.3" y="396.6" style="animation-delay:0.492s">.. ........-+*#%%-@@@=*******++++***+++++++======--==:..........</text>
+<text class="ascii l" x="53.3" y="405.8" style="animation-delay:0.504s">.  .... .:=*##%##+##@+***********++++=++++====+==@%*=::.       .</text>
+<text class="ascii l" x="53.3" y="415.0" style="animation-delay:0.516s">. .....:=-+%@%%%%%%@@*+***#***+*+***++++++====:*%--+**-:........</text>
+<text class="ascii l" x="53.3" y="424.2" style="animation-delay:0.528s">. .. .---#%%%%%%@@@*-=+=++++*+*++**+++++++===:*+-=++++*+-. .....</text>
+<text class="ascii l" x="53.3" y="433.4" style="animation-delay:0.540s">. ..:-+-=#%%%@@@@*-+*+++=+******+++=+==+=====+#++++*+*+**+-. ...</text>
+<text class="ascii l" x="53.3" y="442.6" style="animation-delay:0.552s">  ..-*-*%@%#%#*+-+++=++=+++++++*++**====-=++=+@-=+++=++***+=:.</text>
+<text class="ascii l" x="53.3" y="451.8" style="animation-delay:0.564s"> .-*%+#@%++%@%+++**++*=+=+=--:--::--+=+-*+=++#+********+****+=:</text>
+<text class="ascii l" x="53.3" y="461.0" style="animation-delay:0.576s">-=#*=++++*#%+*+++**+++++++++*+=**==+=++++++++++===+++++==+****=-</text>
+<text class="ascii l" x="53.3" y="470.2" style="animation-delay:0.588s">+*++++**#+*-*=*++++**+++++++=#*=+*++++++++++++++**+++++++++++*#+</text>
+<text class="ascii l" x="53.3" y="479.4" style="animation-delay:0.600s">+=*#*+%@*=+%++++*+++++++*++#*+++=+++++++++++++++++++++++====+++*</text>
+<text class="ascii l" x="53.3" y="488.6" style="animation-delay:0.612s">*%++#@@*+#%=++++=+++++==**++++++=+=++++++++++**+++++++++=*#%%+++</text>
+<text class="ascii l" x="53.3" y="497.8" style="animation-delay:0.624s">%+#@@+=+**++***++++=*#*+==+=++++++=+++++++++**+++*+++++++*##*+++</text>
+<text class="ascii l" x="53.3" y="507.0" style="animation-delay:0.636s">++@#-##+##+=++*=***+++*++++++=++=++++*+++*+++++**++=+++++++==+++</text>
+<text class="ascii l" x="53.3" y="516.2" style="animation-delay:0.648s">+@+*#++%=--*++=*++**+++++++++++++++*++++++*++++*=++++++++=++++++</text>
 <text class="l" x="400" y="32" fill="#c9d1d9" style="animation-delay:0.60s"><tspan>joao@bah </tspan><tspan>-———————————————————————————————————————————————-—-</tspan></text>
-<text class="l" x="400" y="52" fill="#c9d1d9" style="animation-delay:0.67s"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan><tspan>:</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">3 anos, 8 meses, 13 dias</tspan></text>
+<text class="l" x="400" y="52" fill="#c9d1d9" style="animation-delay:0.67s"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan><tspan>:</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">3 anos, 8 meses, 12 dias</tspan></text>
 <text class="l" x="400" y="72" fill="#c9d1d9" style="animation-delay:0.74s"><tspan class="cc">. </tspan><tspan class="key">Host</tspan><tspan>:</tspan><tspan class="cc"> ............................. </tspan><tspan class="value">IFPR Campus Cascavel</tspan></text>
 <text class="l" x="400" y="92" fill="#c9d1d9" style="animation-delay:0.81s"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan><tspan>:</tspan><tspan class="cc"> .................................. </tspan><tspan class="value">TADS · 1º ano</tspan></text>
 <text class="l" x="400" y="112" fill="#c9d1d9" style="animation-delay:0.88s"><tspan class="cc">. </tspan><tspan class="key">Server</tspan><tspan>:</tspan><tspan class="cc"> ........... </tspan><tspan class="value">Oracle Cloud ARM64 · Ubuntu · Docker</tspan></text>
