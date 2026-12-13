@@ -1,15 +1,15 @@
 <a href="https://github.com/JoaoBah">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/dark_mode.svg?v=1797127492">
-    <img alt="João Vitor — perfil do GitHub" src="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/light_mode.svg?v=1797127492">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/dark_mode.svg?v=1797202312">
+    <img alt="João Vitor — perfil do GitHub" src="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/light_mode.svg?v=1797202312">
   </picture>
 </a>
 
 Sou o João, tenho TADS no IFPR de Cascavel e trabalho com frota. Boa parte do que eu escrevo nasce de um problema que apareceu no dia a dia: planilha que não aguenta mais, escala feita no papel, login repetido em cinco sistemas. Aqui ficam as coisas que saíram dessa bagunça.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/sessao_dark.svg?v=1797127492">
-  <img alt="Terminal com minha stack, projetos, atividade no GitHub e linguagens" src="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/sessao_light.svg?v=1797127492">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/sessao_dark.svg?v=1797202312">
+  <img alt="Terminal com minha stack, projetos, atividade no GitHub e linguagens" src="https://raw.githubusercontent.com/JoaoBah/JoaoBah/main/assets/sessao_light.svg?v=1797202312">
 </picture>
 
 <details>

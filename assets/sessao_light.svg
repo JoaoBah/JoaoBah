@@ -87,20 +87,20 @@ text { white-space: pre; font-size: 15px; }
 <clipPath id="k70"><rect x="136.0" y="472.40000000000003" height="24" width="0"><animate attributeName="width" calcMode="discrete" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;171.0;180.0" keyTimes="0.0000;0.0500;0.1000;0.1500;0.2000;0.2500;0.3000;0.3500;0.4000;0.4500;0.5000;0.5500;0.6000;0.6500;0.7000;0.7500;0.8000;0.8500;0.9000;0.9500;1.0000" begin="6.74s" dur="0.90s" fill="freeze"/></rect></clipPath>
 <text x="136.0" y="489.40000000000003" fill="#1f2328" clip-path="url(#k70)" textLength="180.0" lengthAdjust="spacing">./linguagens --top 5</text>
 <text class="o" x="46.0" y="512.4000000000001" fill="#24292f" style="animation-delay:7.89s">JavaScript</text>
-<text class="o" x="163.0" y="512.4000000000001" fill="#0d9488" style="animation-delay:7.89s">████████████</text>
-<text class="o" x="271.0" y="512.4000000000001" fill="#dde3ea" style="animation-delay:7.89s">░░░░░░░░░░░░░░░░░░</text>
-<text class="o" x="451.0" y="512.4000000000001" fill="#1f2328" style="animation-delay:7.89s">38.3%</text>
+<text class="o" x="163.0" y="512.4000000000001" fill="#0d9488" style="animation-delay:7.89s">██████████</text>
+<text class="o" x="253.0" y="512.4000000000001" fill="#dde3ea" style="animation-delay:7.89s">░░░░░░░░░░░░░░░░░░░░</text>
+<text class="o" x="451.0" y="512.4000000000001" fill="#1f2328" style="animation-delay:7.89s">34.2%</text>
 <text class="o" x="46.0" y="535.4000000000001" fill="#24292f" style="animation-delay:7.98s">HTML</text>
-<text class="o" x="163.0" y="535.4000000000001" fill="#0d9488" style="animation-delay:7.98s">█████████</text>
-<text class="o" x="244.0" y="535.4000000000001" fill="#dde3ea" style="animation-delay:7.98s">░░░░░░░░░░░░░░░░░░░░░</text>
-<text class="o" x="451.0" y="535.4000000000001" fill="#1f2328" style="animation-delay:7.98s">30.9%</text>
-<text class="o" x="46.0" y="558.4000000000001" fill="#24292f" style="animation-delay:8.07s">CSS</text>
+<text class="o" x="163.0" y="535.4000000000001" fill="#0d9488" style="animation-delay:7.98s">████████</text>
+<text class="o" x="235.0" y="535.4000000000001" fill="#dde3ea" style="animation-delay:7.98s">░░░░░░░░░░░░░░░░░░░░░░</text>
+<text class="o" x="451.0" y="535.4000000000001" fill="#1f2328" style="animation-delay:7.98s">27.5%</text>
+<text class="o" x="46.0" y="558.4000000000001" fill="#24292f" style="animation-delay:8.07s">Python</text>
 <text class="o" x="163.0" y="558.4000000000001" fill="#0d9488" style="animation-delay:8.07s">██████</text>
 <text class="o" x="217.0" y="558.4000000000001" fill="#dde3ea" style="animation-delay:8.07s">░░░░░░░░░░░░░░░░░░░░░░░░</text>
-<text class="o" x="451.0" y="558.4000000000001" fill="#1f2328" style="animation-delay:8.07s">18.9%</text>
-<text class="o" x="46.0" y="581.4000000000001" fill="#24292f" style="animation-delay:8.16s">Python</text>
-<text class="o" x="163.0" y="581.4000000000001" fill="#0d9488" style="animation-delay:8.16s">████</text>
-<text class="o" x="199.0" y="581.4000000000001" fill="#dde3ea" style="animation-delay:8.16s">░░░░░░░░░░░░░░░░░░░░░░░░░░</text>
-<text class="o" x="451.0" y="581.4000000000001" fill="#1f2328" style="animation-delay:8.16s">11.9%</text>
+<text class="o" x="451.0" y="558.4000000000001" fill="#1f2328" style="animation-delay:8.07s">21.5%</text>
+<text class="o" x="46.0" y="581.4000000000001" fill="#24292f" style="animation-delay:8.16s">CSS</text>
+<text class="o" x="163.0" y="581.4000000000001" fill="#0d9488" style="animation-delay:8.16s">█████</text>
+<text class="o" x="208.0" y="581.4000000000001" fill="#dde3ea" style="animation-delay:8.16s">░░░░░░░░░░░░░░░░░░░░░░░░░</text>
+<text class="o" x="451.0" y="581.4000000000001" fill="#1f2328" style="animation-delay:8.16s">16.8%</text>
 <text class="o" x="28" y="618.2" fill="#0d9488" style="animation-delay:8.25s">joao@bah:~$ <tspan class="cur">█</tspan></text>
 </svg>
