@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="985px" height="530px" font-family="Consolas,'DejaVu Sans Mono',Menlo,'Courier New',monospace" font-size="16px">
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="985px" height="566px" font-family="Consolas,'DejaVu Sans Mono',Menlo,'Courier New',monospace" font-size="16px">
 <style>
 text, tspan { white-space: pre; }
 .ascii { fill: #0f766e; font-size: 7.67px; }
@@ -10,87 +10,98 @@ text, tspan { white-space: pre; }
 .del { fill: #cf222e; }
 .l { animation: in .35s ease-out both; }
 .cur { fill: #0d9488; animation: blink 1s steps(1) infinite; }
+.scan { fill: #0f766e; opacity: .0; animation: varre 7s ease-in-out 2.2s infinite; }
+.glitch { animation: gl 9s steps(1) 4s infinite; }
+@keyframes varre { 0% { transform: translateY(0); opacity: 0; } 8% { opacity: .55; }
+  45% { transform: translateY(505px); opacity: .55; } 52%, 100% { transform: translateY(505px); opacity: 0; } }
+@keyframes gl { 0%, 100% { transform: none; } 96% { transform: translateX(3px); } 97% { transform: translateX(-2px); } 98% { transform: none; } }
 @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
 @keyframes blink { 50% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .l { animation: none; } .cur { animation: none; } }
 </style>
-<rect x="0.5" y="0.5" width="984" height="529" rx="15" fill="#f6f8fa" stroke="#d0d7de"/>
-<text class="ascii l" x="53.3" y="19.4" style="animation-delay:0.000s">@%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%@%@@@@@@%@@@@%</text>
-<text class="ascii l" x="53.3" y="28.6" style="animation-delay:0.012s">%@@%%%%%%%%%%%%%%%@@@@@%%%##########%%%%@@@@@%@@@@@@@%%%%%@%%%%%</text>
-<text class="ascii l" x="53.3" y="37.8" style="animation-delay:0.024s">%%%@@@@@@@@@@@@@@@@@@%%####**++++*+++=+*##%@%@%%@@@@%@@@%%%%%%%</text>
-<text class="ascii l" x="53.3" y="47.0" style="animation-delay:0.036s">@@@%@%%%@@%%%%%%%%%##*++===-----:--=*%##%%#%@@@@@@@@%%@%@%@@@@%%</text>
-<text class="ascii l" x="53.3" y="56.2" style="animation-delay:0.048s">%%%%%%%%%%%%@@@@%%#**++----:::::==*+%#-#=*@@@@@@@@@@@@@@@@%%</text>
-<text class="ascii l" x="53.3" y="65.4" style="animation-delay:0.060s">%%%%%%%%@@%@@@%%#**++++++=--:.:::-=*%-*=*##*+#%@@@@@@@%@%%%%%</text>
-<text class="ascii l" x="53.3" y="74.6" style="animation-delay:0.072s">%%@@@@@%@%%%@@%#*+===--::--==--*-+##.:+:=-=+#%*#@@@@%@%@@@@@%%</text>
-<text class="ascii l" x="53.3" y="83.8" style="animation-delay:0.084s">%@%@@@@@@%@@%%*#****=-====--:--==@# =-:--* +=++@#@@@@@@%%@%@@@%</text>
-<text class="ascii l" x="53.3" y="93.0" style="animation-delay:0.096s">@@@@@@@@@@%%%%*=+=...:::......=-=-  ..:=:*+=:+@##@@@%@@@@%%@%</text>
-<text class="ascii l" x="53.3" y="102.2" style="animation-delay:0.108s">%%%%@%@@@@@%*--..==-:....  -#@%%%#%%*=++-*+:.#*#%%#%@%@@@@%%@%%</text>
-<text class="ascii l" x="53.3" y="111.4" style="animation-delay:0.120s">@@@@@@@@@%*=-:.    .==. -*%#**#*#*%##%#*#++..*+**#%#%%@%@@@@%%</text>
-<text class="ascii l" x="53.3" y="120.6" style="animation-delay:0.132s">@@@@@@%%%*+-:..    ...+#*++#%#*+==-+##*++--+%*=*#%*=*%@@%@@@@%%</text>
-<text class="ascii l" x="53.3" y="129.8" style="animation-delay:0.144s">%%%%%%%@%*+=:-:=#%%########******++###*=:*+-.-*+*@=-#*%@@%@@@@%%</text>
-<text class="ascii l" x="53.3" y="139.0" style="animation-delay:0.156s">%%%%%%%%*=::*%%####%%%#%%@%%###%%++*%%#%%-=+====+-.=*+#%%@@@@@%%</text>
-<text class="ascii l" x="53.3" y="148.2" style="animation-delay:0.168s">%%%%%%%#+-#%#*####%%%@%*--=====+#%@%**%###*-+=%%*-. +=*%@@@@@%%%</text>
-<text class="ascii l" x="53.3" y="157.4" style="animation-delay:0.180s">%%%%%%%+=@##*###%%%@+==++++++*+*+++*#%*+*%%%*++%*** :=+*%%%%@%%%</text>
-<text class="ascii l" x="53.3" y="166.6" style="animation-delay:0.192s">%%%%%%#+%##%%%%%%@#=++++**+++++++++***+%#==*%+***#*# :=+%%%%%%%%</text>
-<text class="ascii l" x="53.3" y="175.8" style="animation-delay:0.204s">@@%%@%#+%%%%%%%%@+-:-:---===---:..:----++*%*=-*%***#%#%%</text>
-<text class="ascii l" x="53.3" y="185.0" style="animation-delay:0.216s">@@@@@%#+=*@%%%%%#-+=-=- .... :+*#%%%%@%=--=-+*++%**##==*#%</text>
-<text class="ascii l" x="53.3" y="194.2" style="animation-delay:0.228s">@@@@@%#%%=-=*%%#%%*###@*#++**###+++**#%%%=-.::.-#%%*#*=*#%</text>
-<text class="ascii l" x="53.3" y="203.4" style="animation-delay:0.240s">@@@%%*#*@-: #*.+-+=+++#@**%%=#+=*@@@@@#*%@#%-----=%#+##%%@@@@@%%</text>
-<text class="ascii l" x="53.3" y="212.6" style="animation-delay:0.252s">%@@@@@@%%+=-##@+=-=--**=%+-%-=-++:-::+=+#.-*#====--%****#@@@@@%%</text>
-<text class="ascii l" x="53.3" y="221.8" style="animation-delay:0.264s">@@@@@@@@@@+=+#@+%%#@#*#*:*+#@@#+%+%**#%%%-=--*+++:::%*+=*#@@%@@%</text>
-<text class="ascii l" x="53.3" y="231.0" style="animation-delay:0.276s">%@@%%*##+ :-++*+@***+##=+**-%*+**+-:-@*-%===--.:--+:*%++##%%%%%%</text>
-<text class="ascii l" x="53.3" y="240.2" style="animation-delay:0.288s">%@@@@@@#%%%%##=*+----+  ::.=*%+:.-#%%###---==------+.:==+#@@@@%</text>
-<text class="ascii l" x="53.3" y="249.4" style="animation-delay:0.300s">@@@@%#**++***+..-=+== +*.+=- :*=+===-:::-===---::=:-++%+%%@@@%</text>
-<text class="ascii l" x="53.3" y="258.6" style="animation-delay:0.312s">%%%%%+=:      ----:-=-+:--:==:#=----==-=-=--:-----*#-=@-</text>
-<text class="ascii l" x="53.3" y="267.8" style="animation-delay:0.324s">@@@@@%#*#%#==-::----=+++*=+***=+----==--==-::---:=+**+#+</text>
-<text class="ascii l" x="53.3" y="277.0" style="animation-delay:0.336s">@@@@@#*=%#++**:::--=*--++*+==+***----------:=--:+=.==+:+*#%%%%%</text>
-<text class="ascii l" x="53.3" y="286.2" style="animation-delay:0.348s">@@@@@%##%+=.-++.--=..*+--+=++-. -+---------=---+*=-::=*#%#%%%%</text>
-<text class="ascii l" x="53.3" y="295.4" style="animation-delay:0.360s">@@@@@@%%@#+::=* :--*+*=+#**#%#+*---=----=-=--::=.-=*+*##%</text>
-<text class="ascii l" x="53.3" y="304.6" style="animation-delay:0.372s">@@@@@@%#%#*+++%.:-=--.:--::.::--==:==---::--:.--:#-+*##%@@@@@%%</text>
-<text class="ascii l" x="53.3" y="313.8" style="animation-delay:0.384s">@@@@@@@@%**=-===.:----==**==-=+--=-----==--:.-+.-*==+=*%%@@@@@@%</text>
-<text class="ascii l" x="53.3" y="323.0" style="animation-delay:0.396s">%%%%%%#+---:--=+*-:-======**+=-+-==+-=--:...:=-.%*+*-%#%</text>
-<text class="ascii l" x="53.3" y="332.2" style="animation-delay:0.408s">@%%@@@%*+::      +--==-==--=++=+-=-:-:-::-=-==--::::-+#</text>
-<text class="ascii l" x="53.3" y="341.4" style="animation-delay:0.420s">%%%%%%%#+=-..-:   -+=--=-=+====---=====++=-====.---+***%%%%%%%%%</text>
-<text class="ascii l" x="53.3" y="350.6" style="animation-delay:0.432s">%%%%%%%%%*-:-   .. .:==++========++*+=-=---====...+:-@@@@@@%%</text>
-<text class="ascii l" x="53.3" y="359.8" style="animation-delay:0.444s">%%%%%%@@%##**%- .   .=::-=====++=======-=====---:--*+%@@%%%</text>
-<text class="ascii l" x="53.3" y="369.0" style="animation-delay:0.456s">%%%%%%%%@#*%#* +%-: .+-:--===========+==+=====:+ ==#+%@%@@@%%%%%</text>
-<text class="ascii l" x="53.3" y="378.2" style="animation-delay:0.468s">%%%@@@@@%%#=-::=+%@- +-::--======++==========--++-+##@@@@%%%%%%%</text>
-<text class="ascii l" x="53.3" y="387.4" style="animation-delay:0.480s">%%@%%%%%%@@#*+=:..-  +--:--=-=---=====++========+*##%@%%%@@@%%@%</text>
-<text class="ascii l" x="53.3" y="396.6" style="animation-delay:0.492s">%%@%%%%%%%%*=-:..*   +-------====---=======++++++**++#%%%%%%%%%%</text>
-<text class="ascii l" x="53.3" y="405.8" style="animation-delay:0.504s">%@@%%%%@%#+-::.::=:: =-----------====+====++++=++ .-+##%@@@@@@@%</text>
-<text class="ascii l" x="53.3" y="415.0" style="animation-delay:0.516s">%@%%%%%#+*=. ......  -=---:---=-=---======++++#-.**=--*#%%%%%%%%</text>
-<text class="ascii l" x="53.3" y="424.2" style="animation-delay:0.528s">%@%%@%***:......   -*+=+====-=-==--=======+++#-=*+====-=*%@%%%%%</text>
-<text class="ascii l" x="53.3" y="433.4" style="animation-delay:0.540s">%@%%#*=*+:...    -*=-===+=------===+=++=+++++=:====-=-=--=*%@%%%</text>
-<text class="ascii l" x="53.3" y="442.6" style="animation-delay:0.552s">@@%%*-*-. .:.:-=*===+==+=======-==--++++*+==+= *+===+==---=+#%</text>
-<text class="ascii l" x="53.3" y="451.8" style="animation-delay:0.564s">@%*-.=: .==. .===--==-+=+=+**#**##**=+=*-=+==:=--------=----=+#</text>
-<text class="ascii l" x="53.3" y="461.0" style="animation-delay:0.576s">*+:-+====-:.=-===--=========-=+--++=+==========+++=====++=----+*</text>
-<text class="ascii l" x="53.3" y="470.2" style="animation-delay:0.588s">=-====--:=-*-+-====--=======+:-+=-==============--===========-:=</text>
-<text class="ascii l" x="53.3" y="479.4" style="animation-delay:0.600s">=+-:-=. -+=.====-=======-==:-===+=======================++++===-</text>
-<text class="ascii l" x="53.3" y="488.6" style="animation-delay:0.612s">-.==:  -=:.+====+=====++--======+=+==========--=========+-:..===</text>
-<text class="ascii l" x="53.3" y="497.8" style="animation-delay:0.624s">.=:  =+=--==---====+-:-=++=+======+=========--===-=======-::-===</text>
-<text class="ascii l" x="53.3" y="507.0" style="animation-delay:0.636s">== :*::=::=+==-+---===-======+==+====-===-=====--==+=======++===</text>
-<text class="ascii l" x="53.3" y="516.2" style="animation-delay:0.648s">= =-:==.+**-==+-==--===============-======-====-+========+======</text>
-<text class="l" x="400" y="32" fill="#24292f" style="animation-delay:0.60s"><tspan>joao@bah </tspan><tspan>-———————————————————————————————————————————————-—-</tspan></text>
-<text class="l" x="400" y="52" fill="#24292f" style="animation-delay:0.67s"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan><tspan>:</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">3 anos, 8 meses, 13 dias</tspan></text>
-<text class="l" x="400" y="72" fill="#24292f" style="animation-delay:0.74s"><tspan class="cc">. </tspan><tspan class="key">Host</tspan><tspan>:</tspan><tspan class="cc"> ............................. </tspan><tspan class="value">IFPR Campus Cascavel</tspan></text>
-<text class="l" x="400" y="92" fill="#24292f" style="animation-delay:0.81s"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan><tspan>:</tspan><tspan class="cc"> .................................. </tspan><tspan class="value">TADS · 1º ano</tspan></text>
-<text class="l" x="400" y="112" fill="#24292f" style="animation-delay:0.88s"><tspan class="cc">. </tspan><tspan class="key">Server</tspan><tspan>:</tspan><tspan class="cc"> ........... </tspan><tspan class="value">Oracle Cloud ARM64 · Ubuntu · Docker</tspan></text>
-<text class="l" x="400" y="132" fill="#24292f" style="animation-delay:0.95s"><tspan class="cc">. </tspan></text>
-<text class="l" x="400" y="152" fill="#24292f" style="animation-delay:1.02s"><tspan class="cc">. </tspan><tspan class="key">Linguagens</tspan><tspan>.</tspan><tspan class="key">Código</tspan><tspan>:</tspan><tspan class="cc"> .................. </tspan><tspan class="value">JavaScript, C, SQL</tspan></text>
-<text class="l" x="400" y="172" fill="#24292f" style="animation-delay:1.09s"><tspan class="cc">. </tspan><tspan class="key">Linguagens</tspan><tspan>.</tspan><tspan class="key">Marcação</tspan><tspan>:</tspan><tspan class="cc"> ............ </tspan><tspan class="value">HTML, CSS, LaTeX, JSON</tspan></text>
-<text class="l" x="400" y="192" fill="#24292f" style="animation-delay:1.16s"><tspan class="cc">. </tspan><tspan class="key">Linguagens</tspan><tspan>.</tspan><tspan class="key">Faladas</tspan><tspan>:</tspan><tspan class="cc"> .......................... </tspan><tspan class="value">Português</tspan></text>
-<text class="l" x="400" y="212" fill="#24292f" style="animation-delay:1.23s"><tspan class="cc">. </tspan></text>
-<text class="l" x="400" y="232" fill="#24292f" style="animation-delay:1.30s"><tspan class="cc">. </tspan><tspan class="key">Stack</tspan><tspan>.</tspan><tspan class="key">Backend</tspan><tspan>:</tspan><tspan class="cc"> ......................... </tspan><tspan class="value">n8n, PostgreSQL</tspan></text>
-<text class="l" x="400" y="252" fill="#24292f" style="animation-delay:1.37s"><tspan class="cc">. </tspan><tspan class="key">Stack</tspan><tspan>.</tspan><tspan class="key">Infra</tspan><tspan>:</tspan><tspan class="cc"> ................. </tspan><tspan class="value">Docker, Nginx, Cloudflare</tspan></text>
-<text class="l" x="400" y="272" fill="#24292f" style="animation-delay:1.44s"><tspan class="cc">. </tspan></text>
-<text class="l" x="400" y="292" fill="#24292f" style="animation-delay:1.51s"><tspan class="cc">. </tspan><tspan class="key">Projetos</tspan><tspan>.</tspan><tspan class="key">Trabalho</tspan><tspan>:</tspan><tspan class="cc"> .............. </tspan><tspan class="value">SGE Frota, Escala, SSO</tspan></text>
-<text class="l" x="400" y="312" fill="#24292f" style="animation-delay:1.58s"><tspan class="cc">. </tspan><tspan class="key">Projetos</tspan><tspan>.</tspan><tspan class="key">Pessoal</tspan><tspan>:</tspan><tspan class="cc"> ........... </tspan><tspan class="value">Pingou (finanças pessoais)</tspan></text>
-<text class="l" x="400" y="332" fill="#24292f" style="animation-delay:1.65s"><tspan class="cc">. </tspan><tspan class="key">Hobbies</tspan><tspan>.</tspan><tspan class="key">Garagem</tspan><tspan>:</tspan><tspan class="cc"> ............. </tspan><tspan class="value">Vectra 2008 + peças em 3D</tspan></text>
-<text class="l" x="400" y="372" fill="#24292f" style="animation-delay:1.79s"><tspan>- Contato </tspan><tspan>-——————————————————————————————————————————————-—-</tspan></text>
-<text class="l" x="400" y="392" fill="#24292f" style="animation-delay:1.86s"><tspan class="cc">. </tspan><tspan class="key">GitHub</tspan><tspan>:</tspan><tspan class="cc"> ........................................ </tspan><tspan class="value">JoaoBah</tspan></text>
-<text class="l" x="400" y="432" fill="#24292f" style="animation-delay:2.00s"><tspan>- GitHub Stats </tspan><tspan>-—————————————————————————————————————————-—-</tspan></text>
-<text class="l" x="400" y="452" fill="#24292f" style="animation-delay:2.07s"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan><tspan>:</tspan><tspan class="cc"> .... </tspan><tspan class="value">8 {Contribuí: 0}</tspan><tspan> | </tspan><tspan class="key">Stars</tspan><tspan>:</tspan><tspan class="cc"> ................ </tspan><tspan class="value">0</tspan></text>
-<text class="l" x="400" y="472" fill="#24292f" style="animation-delay:2.14s"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan><tspan>:</tspan><tspan class="cc"> ................ </tspan><tspan class="value">34</tspan><tspan> | </tspan><tspan class="key">Seguidores</tspan><tspan>:</tspan><tspan class="cc"> ........... </tspan><tspan class="value">9</tspan></text>
-<text class="l" x="400" y="492" fill="#24292f" style="animation-delay:2.21s"><tspan class="cc">. </tspan><tspan class="key">Linhas de código</tspan><tspan>:</tspan><tspan class="cc"> ............. </tspan><tspan class="value">3.275</tspan><tspan> ( </tspan><tspan class="add">4.147++</tspan><tspan>, </tspan><tspan class="del">872--</tspan><tspan> )</tspan></text>
-<text class="l" x="400" y="512" fill="#24292f" style="animation-delay:2.28s"><tspan class="key">joao@bah</tspan><tspan>:~$ </tspan><tspan class="cur">_</tspan></text>
+<rect x="0.5" y="0.5" width="984" height="565" rx="15" fill="#f6f8fa" stroke="#d0d7de"/>
+<circle cx="26" cy="22" r="6" fill="#ff5f56"/><circle cx="46" cy="22" r="6" fill="#ffbd2e"/><circle cx="66" cy="22" r="6" fill="#27c93f"/>
+<text x="492.5" y="27" text-anchor="middle" fill="#c0c8d2" style="font-size:13px">joao@bah: ~ — neofetch</text>
+<line x1="0" x2="985" y1="32" y2="32" stroke="#d0d7de"/>
+<g class="glitch">
+<text class="ascii l" x="53.3" y="55.4" style="animation-delay:0.000s">@%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%@%@@@@@@%@@@@%</text>
+<text class="ascii l" x="53.3" y="64.6" style="animation-delay:0.012s">%@@%%%%%%%%%%%%%%%@@@@@%%%##########%%%%@@@@@%@@@@@@@%%%%%@%%%%%</text>
+<text class="ascii l" x="53.3" y="73.8" style="animation-delay:0.024s">%%%@@@@@@@@@@@@@@@@@@%%####**++++*+++=+*##%@%@%%@@@@%@@@%%%%%%%</text>
+<text class="ascii l" x="53.3" y="83.0" style="animation-delay:0.036s">@@@%@%%%@@%%%%%%%%%##*++===-----:--=*%##%%#%@@@@@@@@%%@%@%@@@@%%</text>
+<text class="ascii l" x="53.3" y="92.2" style="animation-delay:0.048s">%%%%%%%%%%%%@@@@%%#**++----:::::==*+%#-#=*@@@@@@@@@@@@@@@@%%</text>
+<text class="ascii l" x="53.3" y="101.4" style="animation-delay:0.060s">%%%%%%%%@@%@@@%%#**++++++=--:.:::-=*%-*=*##*+#%@@@@@@@%@%%%%%</text>
+<text class="ascii l" x="53.3" y="110.6" style="animation-delay:0.072s">%%@@@@@%@%%%@@%#*+===--::--==--*-+##.:+:=-=+#%*#@@@@%@%@@@@@%%</text>
+<text class="ascii l" x="53.3" y="119.8" style="animation-delay:0.084s">%@%@@@@@@%@@%%*#****=-====--:--==@# =-:--* +=++@#@@@@@@%%@%@@@%</text>
+<text class="ascii l" x="53.3" y="129.0" style="animation-delay:0.096s">@@@@@@@@@@%%%%*=+=...:::......=-=-  ..:=:*+=:+@##@@@%@@@@%%@%</text>
+<text class="ascii l" x="53.3" y="138.2" style="animation-delay:0.108s">%%%%@%@@@@@%*--..==-:....  -#@%%%#%%*=++-*+:.#*#%%#%@%@@@@%%@%%</text>
+<text class="ascii l" x="53.3" y="147.4" style="animation-delay:0.120s">@@@@@@@@@%*=-:.    .==. -*%#**#*#*%##%#*#++..*+**#%#%%@%@@@@%%</text>
+<text class="ascii l" x="53.3" y="156.6" style="animation-delay:0.132s">@@@@@@%%%*+-:..    ...+#*++#%#*+==-+##*++--+%*=*#%*=*%@@%@@@@%%</text>
+<text class="ascii l" x="53.3" y="165.8" style="animation-delay:0.144s">%%%%%%%@%*+=:-:=#%%########******++###*=:*+-.-*+*@=-#*%@@%@@@@%%</text>
+<text class="ascii l" x="53.3" y="175.0" style="animation-delay:0.156s">%%%%%%%%*=::*%%####%%%#%%@%%###%%++*%%#%%-=+====+-.=*+#%%@@@@@%%</text>
+<text class="ascii l" x="53.3" y="184.2" style="animation-delay:0.168s">%%%%%%%#+-#%#*####%%%@%*--=====+#%@%**%###*-+=%%*-. +=*%@@@@@%%%</text>
+<text class="ascii l" x="53.3" y="193.4" style="animation-delay:0.180s">%%%%%%%+=@##*###%%%@+==++++++*+*+++*#%*+*%%%*++%*** :=+*%%%%@%%%</text>
+<text class="ascii l" x="53.3" y="202.6" style="animation-delay:0.192s">%%%%%%#+%##%%%%%%@#=++++**+++++++++***+%#==*%+***#*# :=+%%%%%%%%</text>
+<text class="ascii l" x="53.3" y="211.8" style="animation-delay:0.204s">@@%%@%#+%%%%%%%%@+-:-:---===---:..:----++*%*=-*%***#%#%%</text>
+<text class="ascii l" x="53.3" y="221.0" style="animation-delay:0.216s">@@@@@%#+=*@%%%%%#-+=-=- .... :+*#%%%%@%=--=-+*++%**##==*#%</text>
+<text class="ascii l" x="53.3" y="230.2" style="animation-delay:0.228s">@@@@@%#%%=-=*%%#%%*###@*#++**###+++**#%%%=-.::.-#%%*#*=*#%</text>
+<text class="ascii l" x="53.3" y="239.4" style="animation-delay:0.240s">@@@%%*#*@-: #*.+-+=+++#@**%%=#+=*@@@@@#*%@#%-----=%#+##%%@@@@@%%</text>
+<text class="ascii l" x="53.3" y="248.6" style="animation-delay:0.252s">%@@@@@@%%+=-##@+=-=--**=%+-%-=-++:-::+=+#.-*#====--%****#@@@@@%%</text>
+<text class="ascii l" x="53.3" y="257.8" style="animation-delay:0.264s">@@@@@@@@@@+=+#@+%%#@#*#*:*+#@@#+%+%**#%%%-=--*+++:::%*+=*#@@%@@%</text>
+<text class="ascii l" x="53.3" y="267.0" style="animation-delay:0.276s">%@@%%*##+ :-++*+@***+##=+**-%*+**+-:-@*-%===--.:--+:*%++##%%%%%%</text>
+<text class="ascii l" x="53.3" y="276.2" style="animation-delay:0.288s">%@@@@@@#%%%%##=*+----+  ::.=*%+:.-#%%###---==------+.:==+#@@@@%</text>
+<text class="ascii l" x="53.3" y="285.4" style="animation-delay:0.300s">@@@@%#**++***+..-=+== +*.+=- :*=+===-:::-===---::=:-++%+%%@@@%</text>
+<text class="ascii l" x="53.3" y="294.6" style="animation-delay:0.312s">%%%%%+=:      ----:-=-+:--:==:#=----==-=-=--:-----*#-=@-</text>
+<text class="ascii l" x="53.3" y="303.8" style="animation-delay:0.324s">@@@@@%#*#%#==-::----=+++*=+***=+----==--==-::---:=+**+#+</text>
+<text class="ascii l" x="53.3" y="313.0" style="animation-delay:0.336s">@@@@@#*=%#++**:::--=*--++*+==+***----------:=--:+=.==+:+*#%%%%%</text>
+<text class="ascii l" x="53.3" y="322.2" style="animation-delay:0.348s">@@@@@%##%+=.-++.--=..*+--+=++-. -+---------=---+*=-::=*#%#%%%%</text>
+<text class="ascii l" x="53.3" y="331.4" style="animation-delay:0.360s">@@@@@@%%@#+::=* :--*+*=+#**#%#+*---=----=-=--::=.-=*+*##%</text>
+<text class="ascii l" x="53.3" y="340.6" style="animation-delay:0.372s">@@@@@@%#%#*+++%.:-=--.:--::.::--==:==---::--:.--:#-+*##%@@@@@%%</text>
+<text class="ascii l" x="53.3" y="349.8" style="animation-delay:0.384s">@@@@@@@@%**=-===.:----==**==-=+--=-----==--:.-+.-*==+=*%%@@@@@@%</text>
+<text class="ascii l" x="53.3" y="359.0" style="animation-delay:0.396s">%%%%%%#+---:--=+*-:-======**+=-+-==+-=--:...:=-.%*+*-%#%</text>
+<text class="ascii l" x="53.3" y="368.2" style="animation-delay:0.408s">@%%@@@%*+::      +--==-==--=++=+-=-:-:-::-=-==--::::-+#</text>
+<text class="ascii l" x="53.3" y="377.4" style="animation-delay:0.420s">%%%%%%%#+=-..-:   -+=--=-=+====---=====++=-====.---+***%%%%%%%%%</text>
+<text class="ascii l" x="53.3" y="386.6" style="animation-delay:0.432s">%%%%%%%%%*-:-   .. .:==++========++*+=-=---====...+:-@@@@@@%%</text>
+<text class="ascii l" x="53.3" y="395.8" style="animation-delay:0.444s">%%%%%%@@%##**%- .   .=::-=====++=======-=====---:--*+%@@%%%</text>
+<text class="ascii l" x="53.3" y="405.0" style="animation-delay:0.456s">%%%%%%%%@#*%#* +%-: .+-:--===========+==+=====:+ ==#+%@%@@@%%%%%</text>
+<text class="ascii l" x="53.3" y="414.2" style="animation-delay:0.468s">%%%@@@@@%%#=-::=+%@- +-::--======++==========--++-+##@@@@%%%%%%%</text>
+<text class="ascii l" x="53.3" y="423.4" style="animation-delay:0.480s">%%@%%%%%%@@#*+=:..-  +--:--=-=---=====++========+*##%@%%%@@@%%@%</text>
+<text class="ascii l" x="53.3" y="432.6" style="animation-delay:0.492s">%%@%%%%%%%%*=-:..*   +-------====---=======++++++**++#%%%%%%%%%%</text>
+<text class="ascii l" x="53.3" y="441.8" style="animation-delay:0.504s">%@@%%%%@%#+-::.::=:: =-----------====+====++++=++ .-+##%@@@@@@@%</text>
+<text class="ascii l" x="53.3" y="451.0" style="animation-delay:0.516s">%@%%%%%#+*=. ......  -=---:---=-=---======++++#-.**=--*#%%%%%%%%</text>
+<text class="ascii l" x="53.3" y="460.2" style="animation-delay:0.528s">%@%%@%***:......   -*+=+====-=-==--=======+++#-=*+====-=*%@%%%%%</text>
+<text class="ascii l" x="53.3" y="469.4" style="animation-delay:0.540s">%@%%#*=*+:...    -*=-===+=------===+=++=+++++=:====-=-=--=*%@%%%</text>
+<text class="ascii l" x="53.3" y="478.6" style="animation-delay:0.552s">@@%%*-*-. .:.:-=*===+==+=======-==--++++*+==+= *+===+==---=+#%</text>
+<text class="ascii l" x="53.3" y="487.8" style="animation-delay:0.564s">@%*-.=: .==. .===--==-+=+=+**#**##**=+=*-=+==:=--------=----=+#</text>
+<text class="ascii l" x="53.3" y="497.0" style="animation-delay:0.576s">*+:-+====-:.=-===--=========-=+--++=+==========+++=====++=----+*</text>
+<text class="ascii l" x="53.3" y="506.2" style="animation-delay:0.588s">=-====--:=-*-+-====--=======+:-+=-==============--===========-:=</text>
+<text class="ascii l" x="53.3" y="515.4" style="animation-delay:0.600s">=+-:-=. -+=.====-=======-==:-===+=======================++++===-</text>
+<text class="ascii l" x="53.3" y="524.6" style="animation-delay:0.612s">-.==:  -=:.+====+=====++--======+=+==========--=========+-:..===</text>
+<text class="ascii l" x="53.3" y="533.8" style="animation-delay:0.624s">.=:  =+=--==---====+-:-=++=+======+=========--===-=======-::-===</text>
+<text class="ascii l" x="53.3" y="543.0" style="animation-delay:0.636s">== :*::=::=+==-+---===-======+==+====-===-=====--==+=======++===</text>
+<text class="ascii l" x="53.3" y="552.2" style="animation-delay:0.648s">= =-:==.+**-==+-==--===============-======-====-+========+======</text>
+</g>
+<rect class="scan" x="49.3" y="46.2" width="302.4" height="2.5"/>
+<text class="l" x="400" y="68" fill="#24292f" style="animation-delay:0.60s"><tspan>joao@bah </tspan><tspan>-———————————————————————————————————————————————-—-</tspan></text>
+<text class="l" x="400" y="88" fill="#24292f" style="animation-delay:0.67s"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan><tspan>:</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">3 anos, 8 meses, 12 dias</tspan></text>
+<text class="l" x="400" y="108" fill="#24292f" style="animation-delay:0.74s"><tspan class="cc">. </tspan><tspan class="key">Host</tspan><tspan>:</tspan><tspan class="cc"> ............................. </tspan><tspan class="value">IFPR Campus Cascavel</tspan></text>
+<text class="l" x="400" y="128" fill="#24292f" style="animation-delay:0.81s"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan><tspan>:</tspan><tspan class="cc"> .................................. </tspan><tspan class="value">TADS · 1º ano</tspan></text>
+<text class="l" x="400" y="148" fill="#24292f" style="animation-delay:0.88s"><tspan class="cc">. </tspan><tspan class="key">Server</tspan><tspan>:</tspan><tspan class="cc"> ........... </tspan><tspan class="value">Oracle Cloud ARM64 · Ubuntu · Docker</tspan></text>
+<text class="l" x="400" y="168" fill="#24292f" style="animation-delay:0.95s"><tspan class="cc">. </tspan></text>
+<text class="l" x="400" y="188" fill="#24292f" style="animation-delay:1.02s"><tspan class="cc">. </tspan><tspan class="key">Linguagens</tspan><tspan>.</tspan><tspan class="key">Código</tspan><tspan>:</tspan><tspan class="cc"> .................. </tspan><tspan class="value">JavaScript, C, SQL</tspan></text>
+<text class="l" x="400" y="208" fill="#24292f" style="animation-delay:1.09s"><tspan class="cc">. </tspan><tspan class="key">Linguagens</tspan><tspan>.</tspan><tspan class="key">Marcação</tspan><tspan>:</tspan><tspan class="cc"> ............ </tspan><tspan class="value">HTML, CSS, LaTeX, JSON</tspan></text>
+<text class="l" x="400" y="228" fill="#24292f" style="animation-delay:1.16s"><tspan class="cc">. </tspan><tspan class="key">Linguagens</tspan><tspan>.</tspan><tspan class="key">Faladas</tspan><tspan>:</tspan><tspan class="cc"> .......................... </tspan><tspan class="value">Português</tspan></text>
+<text class="l" x="400" y="248" fill="#24292f" style="animation-delay:1.23s"><tspan class="cc">. </tspan></text>
+<text class="l" x="400" y="268" fill="#24292f" style="animation-delay:1.30s"><tspan class="cc">. </tspan><tspan class="key">Stack</tspan><tspan>.</tspan><tspan class="key">Backend</tspan><tspan>:</tspan><tspan class="cc"> ......................... </tspan><tspan class="value">n8n, PostgreSQL</tspan></text>
+<text class="l" x="400" y="288" fill="#24292f" style="animation-delay:1.37s"><tspan class="cc">. </tspan><tspan class="key">Stack</tspan><tspan>.</tspan><tspan class="key">Infra</tspan><tspan>:</tspan><tspan class="cc"> ................. </tspan><tspan class="value">Docker, Nginx, Cloudflare</tspan></text>
+<text class="l" x="400" y="308" fill="#24292f" style="animation-delay:1.44s"><tspan class="cc">. </tspan></text>
+<text class="l" x="400" y="328" fill="#24292f" style="animation-delay:1.51s"><tspan class="cc">. </tspan><tspan class="key">Projetos</tspan><tspan>.</tspan><tspan class="key">Trabalho</tspan><tspan>:</tspan><tspan class="cc"> .............. </tspan><tspan class="value">SGE Frota, Escala, SSO</tspan></text>
+<text class="l" x="400" y="348" fill="#24292f" style="animation-delay:1.58s"><tspan class="cc">. </tspan><tspan class="key">Projetos</tspan><tspan>.</tspan><tspan class="key">Pessoal</tspan><tspan>:</tspan><tspan class="cc"> ........... </tspan><tspan class="value">Pingou (finanças pessoais)</tspan></text>
+<text class="l" x="400" y="368" fill="#24292f" style="animation-delay:1.65s"><tspan class="cc">. </tspan><tspan class="key">Hobbies</tspan><tspan>.</tspan><tspan class="key">Garagem</tspan><tspan>:</tspan><tspan class="cc"> ............. </tspan><tspan class="value">Vectra 2008 + peças em 3D</tspan></text>
+<text class="l" x="400" y="408" fill="#24292f" style="animation-delay:1.79s"><tspan>- Contato </tspan><tspan>-——————————————————————————————————————————————-—-</tspan></text>
+<text class="l" x="400" y="428" fill="#24292f" style="animation-delay:1.86s"><tspan class="cc">. </tspan><tspan class="key">GitHub</tspan><tspan>:</tspan><tspan class="cc"> ........................................ </tspan><tspan class="value">JoaoBah</tspan></text>
+<text class="l" x="400" y="468" fill="#24292f" style="animation-delay:2.00s"><tspan>- GitHub Stats </tspan><tspan>-—————————————————————————————————————————-—-</tspan></text>
+<text class="l" x="400" y="488" fill="#24292f" style="animation-delay:2.07s"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan><tspan>:</tspan><tspan class="cc"> .... </tspan><tspan class="value">8 {Contribuí: 0}</tspan><tspan> | </tspan><tspan class="key">Stars</tspan><tspan>:</tspan><tspan class="cc"> ................ </tspan><tspan class="value">0</tspan></text>
+<text class="l" x="400" y="508" fill="#24292f" style="animation-delay:2.14s"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan><tspan>:</tspan><tspan class="cc"> ................ </tspan><tspan class="value">34</tspan><tspan> | </tspan><tspan class="key">Seguidores</tspan><tspan>:</tspan><tspan class="cc"> ........... </tspan><tspan class="value">9</tspan></text>
+<text class="l" x="400" y="528" fill="#24292f" style="animation-delay:2.21s"><tspan class="cc">. </tspan><tspan class="key">Linhas de código</tspan><tspan>:</tspan><tspan class="cc"> ............. </tspan><tspan class="value">3.275</tspan><tspan> ( </tspan><tspan class="add">4.147++</tspan><tspan>, </tspan><tspan class="del">872--</tspan><tspan> )</tspan></text>
+<text class="l" x="400" y="548" fill="#24292f" style="animation-delay:2.28s"><tspan class="key">joao@bah</tspan><tspan>:~$ </tspan><tspan class="cur">_</tspan></text>
 </svg>

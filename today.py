@@ -55,7 +55,7 @@ ASCII_RAMPA = " .:-=+*#%@"
 INVERTER_NO_CLARO = True
 
 TEMAS = {
-    "dark_mode.svg": dict(bg="#161b22", border="#30363d", text="#c9d1d9", ascii="#14b8a6",
+    "dark_mode.svg": dict(bg="#161b22", border="#30363d", text="#c9d1d9", ascii="#2dd4bf",
                           key="#5eead4", value="#e6edf3", cc="#484f58",
                           add="#3fb950", dele="#f85149"),
     "light_mode.svg": dict(bg="#f6f8fa", border="#d0d7de", text="#24292f", ascii="#0f766e",
@@ -245,15 +245,15 @@ def linhas(stats):
 
 def svg(tema, linhas_dir, ascii_art):
     t = TEMAS[tema]
-    rx, ry, r_step = 400, 32, 20
+    rx, ry, r_step, topo = 400, 32 + 36, 20, 36
     h = int(ry + (len(linhas_dir) + 1) * r_step - 2)
     w = 985
     # cabe a arte em ~365 x (h - 24) px, mantendo a proporção de célula 0.6 x 1.2 em
     cols = max(len(l) for l in ascii_art)
-    a_font = min(365 / (cols * 0.6), (h - 24) / (len(ascii_art) * 1.2), 12)
+    a_font = min(365 / (cols * 0.6), (h - topo - 24) / (len(ascii_art) * 1.2), 12)
     a_step = a_font * 1.2
     ax = 18 + (365 - cols * a_font * 0.6) / 2
-    ay = (h - len(ascii_art) * a_step) / 2 + a_step * 0.8
+    ay = topo + (h - topo - len(ascii_art) * a_step) / 2 + a_step * 0.8
     if tema.startswith("light") and INVERTER_NO_CLARO:
         tabela = str.maketrans(ASCII_RAMPA, ASCII_RAMPA[::-1])
         ascii_art = [l.translate(tabela) for l in ascii_art]
@@ -268,6 +268,11 @@ text, tspan {{ white-space: pre; }}
 .del {{ fill: {t['dele']}; }}
 .l {{ animation: in .35s ease-out both; }}
 .cur {{ fill: {t['key']}; animation: blink 1s steps(1) infinite; }}
+.scan {{ fill: {t['ascii']}; opacity: .0; animation: varre 7s ease-in-out 2.2s infinite; }}
+.glitch {{ animation: gl 9s steps(1) 4s infinite; }}
+@keyframes varre {{ 0% {{ transform: translateY(0); opacity: 0; }} 8% {{ opacity: .55; }}
+  45% {{ transform: translateY({{ALT}}px); opacity: .55; }} 52%, 100% {{ transform: translateY({{ALT}}px); opacity: 0; }} }}
+@keyframes gl {{ 0%, 100% {{ transform: none; }} 96% {{ transform: translateX(3px); }} 97% {{ transform: translateX(-2px); }} 98% {{ transform: none; }} }}
 @keyframes in {{ from {{ opacity: 0; transform: translateX(-6px); }} to {{ opacity: 1; transform: none; }} }}
 @keyframes blink {{ 50% {{ opacity: 0; }} }}
 @media (prefers-reduced-motion: reduce) {{ .l {{ animation: none; }} .cur {{ animation: none; }} }}
@@ -278,10 +283,19 @@ text, tspan {{ white-space: pre; }}
         f'font-family="Consolas,\'DejaVu Sans Mono\',Menlo,\'Courier New\',monospace" font-size="16px">',
         f"<style>{css}</style>",
         f'<rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="15" fill="{t["bg"]}" stroke="{t["border"]}"/>',
+        '<circle cx="26" cy="22" r="6" fill="#ff5f56"/><circle cx="46" cy="22" r="6" fill="#ffbd2e"/>'
+        '<circle cx="66" cy="22" r="6" fill="#27c93f"/>',
+        f'<text x="{w / 2}" y="27" text-anchor="middle" fill="{t["cc"]}" style="font-size:13px">{escape(PROMPT)}: ~ — neofetch</text>',
+        f'<line x1="0" x2="{w}" y1="{topo - 4}" y2="{topo - 4}" stroke="{t["border"]}"/>',
     ]
+    alt = int(len(ascii_art) * a_step)
+    partes[2] = partes[2].replace("{ALT}", str(alt))
+    partes.append('<g class="glitch">')
     for i, linha in enumerate(ascii_art):
         partes.append(f'<text class="ascii l" x="{ax:.1f}" y="{ay + i * a_step:.1f}" '
                       f'style="animation-delay:{i * 0.012:.3f}s">{escape(linha)}</text>')
+    partes.append("</g>")
+    partes.append(f'<rect class="scan" x="{ax - 4:.1f}" y="{ay - a_step:.1f}" width="{cols * a_font * 0.6 + 8:.1f}" height="2.5"/>')
     for i, linha in enumerate(linhas_dir):
         if not linha:
             continue
