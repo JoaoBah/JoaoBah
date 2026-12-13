@@ -129,7 +129,14 @@ def buscar_stats(token):
                 break
             after = h["pageInfo"]["endCursor"]
 
+    extra = {}
+    try:
+        extra = buscar_extra(token)
+    except Exception as e:  # painel de atividade é opcional
+        print("Falha ao buscar atividade/linguagens:", e)
+
     return {
+        **extra,
         "created_at": base["createdAt"],
         "followers": base["followers"]["totalCount"],
         "contributed": base["repositoriesContributedTo"]["totalCount"],
@@ -139,6 +146,25 @@ def buscar_stats(token):
         "add": add,
         "del": dele,
     }
+
+
+def buscar_extra(token):
+    d = gql(
+        """query($login:String!){ user(login:$login){
+             contributionsCollection{ contributionCalendar{ weeks{ contributionDays{ date contributionCount } } } }
+             repositories(first:100, ownerAffiliations:OWNER, isFork:false){ nodes{
+               languages(first:8, orderBy:{field:SIZE, direction:DESC}){ edges{ size node{ name color } } } } }
+        }}""", {"login": USER}, token)["user"]
+    dias = [(x["date"], x["contributionCount"])
+            for w in d["contributionsCollection"]["contributionCalendar"]["weeks"]
+            for x in w["contributionDays"]]
+    por = {}
+    for r in d["repositories"]["nodes"]:
+        for e in r["languages"]["edges"]:
+            nome = e["node"]["name"]
+            atual = por.setdefault(nome, {"name": nome, "color": e["node"]["color"], "size": 0})
+            atual["size"] += e["size"]
+    return {"calendar": dias, "langs": sorted(por.values(), key=lambda l: -l["size"])}
 
 
 def uptime(created_at):
@@ -290,11 +316,13 @@ def main():
     ls = linhas(stats)
     for nome in TEMAS:
         (ROOT / nome).write_text(svg(nome, ls, ascii_art), encoding="utf-8")
+    import extras
+    extras.gerar(stats)
     # muda o ?v= no README para o GitHub não mostrar a imagem antiga do cache
     import re, time
     readme = ROOT / "README.md"
     txt = readme.read_text(encoding="utf-8")
-    novo = re.sub(r"(_mode\.svg)(\?v=\d+)?", rf"\g<1>?v={int(time.time())}", txt)
+    novo = re.sub(r"(/main/[\w/]+\.svg)(\?v=\d+)?", rf"\g<1>?v={int(time.time())}", txt)
     readme.write_text(novo, encoding="utf-8")
     print("SVGs gerados.", stats)
 

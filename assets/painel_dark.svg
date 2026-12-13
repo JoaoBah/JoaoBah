@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="985" height="330" viewBox="0 0 985 330" font-family="Consolas,'DejaVu Sans Mono',Menlo,'Courier New',monospace">
+<style>text{white-space:pre}
+
+.num { fill: #e6edf3; font-size: 30px; font-weight: 700; }
+.lab { fill: #8b949e; font-size: 12.5px; }
+.tit { fill: #5eead4; font-size: 14px; }
+.txt { fill: #c9d1d9; font-size: 13px; }
+.t { animation: sobe .7s ease-out both; }
+.bar { transform-box: fill-box; transform-origin: bottom; animation: cresce .9s cubic-bezier(.2,.8,.2,1) both; }
+.lh { transform-box: fill-box; transform-origin: left; animation: larga 1.1s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes sobe { from { opacity:0; transform: translateY(10px); } to { opacity:1; transform:none; } }
+@keyframes cresce { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes larga { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs></defs>
+
+<rect x=".5" y=".5" width="984" height="329" rx="15" fill="#161b22" stroke="#30363d"/>
+<g class="t" style="animation-delay:0.00s"><text class="num" x="36" y="58">—</text><text class="lab" x="36" y="80">contribuições em 12 meses</text></g>
+<g class="t" style="animation-delay:0.12s"><text class="num" x="272" y="58">—</text><text class="lab" x="272" y="80">dias seguidos agora</text></g>
+<g class="t" style="animation-delay:0.24s"><text class="num" x="508" y="58">—</text><text class="lab" x="508" y="80">maior sequência</text></g>
+<g class="t" style="animation-delay:0.36s"><text class="num" x="744" y="58">—</text><text class="lab" x="744" y="80">melhor dia</text></g>
+<line x1="36" x2="949" y1="104" y2="104" stroke="#30363d"/>
+<text class="tit" x="36" y="134">atividade · últimas 26 semanas</text>
+<text class="txt" x="36" y="210">Os números aparecem depois da primeira execução da Action.</text>
+<text class="tit" x="600" y="134">linguagens mais usadas</text>
+<text class="txt" x="600" y="210">Aparece depois da primeira execução.</text>
+</svg>
