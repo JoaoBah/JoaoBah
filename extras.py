@@ -30,8 +30,7 @@ PROJETOS = [
     ("escala/", "trabalho", "escala de motoristas e ajudantes, com leva e traz"),
     ("sso/", "trabalho", "login único entre sistemas, JWT em cookie de sessão"),
     ("pingou/", "pessoal", "finanças pessoais (a marca também fui eu que fiz)"),
-    ("painel-12v/", "garagem", "tomada + voltímetro no lugar do cinzeiro do Vectra"),
-    ("smart-frota/", "escola", "projeto do CEEP, feito com a Neli"),
+    ("smart-frota/", "escola", "projeto do CEEP"),
 ]
 
 TEMAS = {
