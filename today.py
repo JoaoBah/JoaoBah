@@ -48,6 +48,12 @@ CONTATO = [
 
 LARGURA = 58  # caracteres por linha na coluna da direita
 
+# ASCII art (arquivo ascii.txt). O tamanho da fonte se ajusta sozinho ao espaço.
+# ascii.txt usa caractere denso = parte clara da foto (bom para fundo escuro).
+# No modo claro os caracteres são invertidos para a foto não virar negativo.
+ASCII_RAMPA = " .:-=+*#%@"
+INVERTER_NO_CLARO = True
+
 TEMAS = {
     "dark_mode.svg": dict(bg="#161b22", border="#30363d", text="#c9d1d9", ascii="#14b8a6",
                           key="#5eead4", value="#e6edf3", cc="#484f58",
@@ -213,14 +219,22 @@ def linhas(stats):
 
 def svg(tema, linhas_dir, ascii_art):
     t = TEMAS[tema]
-    ax, ay, a_step = 18, 28, 14.5
     rx, ry, r_step = 400, 32, 20
-    h = int(max(ay + len(ascii_art) * a_step, ry + (len(linhas_dir) + 1) * r_step) - 2)
+    h = int(ry + (len(linhas_dir) + 1) * r_step - 2)
     w = 985
+    # cabe a arte em ~365 x (h - 24) px, mantendo a proporção de célula 0.6 x 1.2 em
+    cols = max(len(l) for l in ascii_art)
+    a_font = min(365 / (cols * 0.6), (h - 24) / (len(ascii_art) * 1.2), 12)
+    a_step = a_font * 1.2
+    ax = 18 + (365 - cols * a_font * 0.6) / 2
+    ay = (h - len(ascii_art) * a_step) / 2 + a_step * 0.8
+    if tema.startswith("light") and INVERTER_NO_CLARO:
+        tabela = str.maketrans(ASCII_RAMPA, ASCII_RAMPA[::-1])
+        ascii_art = [l.translate(tabela) for l in ascii_art]
 
     css = f"""
 text, tspan {{ white-space: pre; }}
-.ascii {{ fill: {t['ascii']}; font-size: 12px; }}
+.ascii {{ fill: {t['ascii']}; font-size: {a_font:.2f}px; }}
 .key {{ fill: {t['key']}; }}
 .value {{ fill: {t['value']}; }}
 .cc {{ fill: {t['cc']}; }}
@@ -240,8 +254,8 @@ text, tspan {{ white-space: pre; }}
         f'<rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="15" fill="{t["bg"]}" stroke="{t["border"]}"/>',
     ]
     for i, linha in enumerate(ascii_art):
-        partes.append(f'<text class="ascii l" x="{ax}" y="{ay + i * a_step:.1f}" '
-                      f'style="animation-delay:{i * 0.025:.3f}s">{escape(linha)}</text>')
+        partes.append(f'<text class="ascii l" x="{ax:.1f}" y="{ay + i * a_step:.1f}" '
+                      f'style="animation-delay:{i * 0.012:.3f}s">{escape(linha)}</text>')
     for i, linha in enumerate(linhas_dir):
         if not linha:
             continue
