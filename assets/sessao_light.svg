@@ -67,8 +67,8 @@ text { white-space: pre; font-size: 15px; }
 <rect class="b" x="215.0" y="416.6" width="9" height="2.0" rx="1.5" fill="#dde3ea" style="animation-delay:5.91s"/>
 <rect class="b" x="228.0" y="416.6" width="9" height="2.0" rx="1.5" fill="#dde3ea" style="animation-delay:5.94s"/>
 <rect class="b" x="241.0" y="416.6" width="9" height="2.0" rx="1.5" fill="#dde3ea" style="animation-delay:5.97s"/>
-<rect class="b" x="254.0" y="416.6" width="9" height="2.0" rx="1.5" fill="#dde3ea" style="animation-delay:6.00s"/>
-<rect class="b" x="267.0" y="411.9" width="9" height="6.8" rx="1.5" fill="#0d9488" style="animation-delay:6.03s"/>
+<rect class="b" x="254.0" y="411.9" width="9" height="6.8" rx="1.5" fill="#0d9488" style="animation-delay:6.00s"/>
+<rect class="b" x="267.0" y="416.6" width="9" height="2.0" rx="1.5" fill="#dde3ea" style="animation-delay:6.03s"/>
 <rect class="b" x="280.0" y="404.4" width="9" height="14.2" rx="1.5" fill="#0d9488" style="animation-delay:6.06s"/>
 <rect class="b" x="293.0" y="416.6" width="9" height="2.0" rx="1.5" fill="#dde3ea" style="animation-delay:6.09s"/>
 <rect class="b" x="306.0" y="416.6" width="9" height="2.0" rx="1.5" fill="#dde3ea" style="animation-delay:6.12s"/>
@@ -80,7 +80,7 @@ text { white-space: pre; font-size: 15px; }
 <text class="o" x="46.0" y="452.6" fill="#8c959f" style="animation-delay:6.50s">contribuições:</text>
 <text class="o" x="181.0" y="452.6" fill="#1f2328" style="animation-delay:6.50s">30</text>
 <text class="o" x="244.0" y="452.6" fill="#8c959f" style="animation-delay:6.50s">· sequência atual:</text>
-<text class="o" x="415.0" y="452.6" fill="#1f2328" style="animation-delay:6.50s">2 d</text>
+<text class="o" x="415.0" y="452.6" fill="#1f2328" style="animation-delay:6.50s">0 d</text>
 <text class="o" x="469.0" y="452.6" fill="#8c959f" style="animation-delay:6.50s">· maior:</text>
 <text class="o" x="550.0" y="452.6" fill="#1f2328" style="animation-delay:6.50s">2 d</text>
 <text class="o" x="28" y="489.40000000000003" fill="#0d9488" style="animation-delay:6.59s">joao@bah:~$</text>
