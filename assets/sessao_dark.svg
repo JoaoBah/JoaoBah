@@ -57,8 +57,8 @@ text { white-space: pre; font-size: 15px; }
 <rect class="b" x="85.0" y="416.6" width="9" height="2.0" rx="1.5" fill="#2b323b" style="animation-delay:5.61s"/>
 <rect class="b" x="98.0" y="416.6" width="9" height="2.0" rx="1.5" fill="#2b323b" style="animation-delay:5.64s"/>
 <rect class="b" x="111.0" y="416.6" width="9" height="2.0" rx="1.5" fill="#2b323b" style="animation-delay:5.67s"/>
-<rect class="b" x="124.0" y="416.6" width="9" height="2.0" rx="1.5" fill="#2b323b" style="animation-delay:5.70s"/>
-<rect class="b" x="137.0" y="389.4" width="9" height="29.2" rx="1.5" fill="#14b8a6" style="animation-delay:5.73s"/>
+<rect class="b" x="124.0" y="411.9" width="9" height="6.8" rx="1.5" fill="#14b8a6" style="animation-delay:5.70s"/>
+<rect class="b" x="137.0" y="393.1" width="9" height="25.5" rx="1.5" fill="#14b8a6" style="animation-delay:5.73s"/>
 <rect class="b" x="150.0" y="416.6" width="9" height="2.0" rx="1.5" fill="#2b323b" style="animation-delay:5.76s"/>
 <rect class="b" x="163.0" y="416.6" width="9" height="2.0" rx="1.5" fill="#2b323b" style="animation-delay:5.79s"/>
 <rect class="b" x="176.0" y="404.4" width="9" height="14.2" rx="1.5" fill="#14b8a6" style="animation-delay:5.82s"/>
