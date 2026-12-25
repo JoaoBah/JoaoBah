@@ -82,7 +82,7 @@ text, tspan { white-space: pre; }
 </g>
 <rect class="scan" x="49.3" y="46.2" width="302.4" height="2.5"/>
 <text class="l" x="400" y="68" fill="#24292f" style="animation-delay:0.60s"><tspan>joao@bah </tspan><tspan>-———————————————————————————————————————————————-—-</tspan></text>
-<text class="l" x="400" y="88" fill="#24292f" style="animation-delay:0.67s"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan><tspan>:</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">3 anos, 8 meses, 24 dias</tspan></text>
+<text class="l" x="400" y="88" fill="#24292f" style="animation-delay:0.67s"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan><tspan>:</tspan><tspan class="cc"> ....................... </tspan><tspan class="value">3 anos, 8 meses, 25 dias</tspan></text>
 <text class="l" x="400" y="108" fill="#24292f" style="animation-delay:0.74s"><tspan class="cc">. </tspan><tspan class="key">Host</tspan><tspan>:</tspan><tspan class="cc"> ............................. </tspan><tspan class="value">IFPR Campus Cascavel</tspan></text>
 <text class="l" x="400" y="128" fill="#24292f" style="animation-delay:0.81s"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan><tspan>:</tspan><tspan class="cc"> .................................. </tspan><tspan class="value">TADS · 1º ano</tspan></text>
 <text class="l" x="400" y="148" fill="#24292f" style="animation-delay:0.88s"><tspan class="cc">. </tspan><tspan class="key">Server</tspan><tspan>:</tspan><tspan class="cc"> ........... </tspan><tspan class="value">Oracle Cloud ARM64 · Ubuntu · Docker</tspan></text>
